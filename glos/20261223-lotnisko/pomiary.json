@@ -898,6 +898,139 @@
     ]
    ],
    "uwagi": "Pytania z intonacja rosnaca. Instrukcja stylu podana w tekscie."
+  },
+  "f3b.wav": {
+   "dlugosc_s": 28.52,
+   "rms_dbfs": -19.2,
+   "szczyt_dbfs": -1.6,
+   "cisza_na_poczatku_s": 0.27,
+   "kawalki_oczekiwane": 11,
+   "kawalki_liczba": 14,
+   "kawalki": [
+    [
+     0.27,
+     2.99
+    ],
+    [
+     3.32,
+     5.12
+    ],
+    [
+     5.49,
+     6.51
+    ],
+    [
+     7.47,
+     9.0
+    ],
+    [
+     9.97,
+     10.91
+    ],
+    [
+     11.66,
+     12.72
+    ],
+    [
+     13.43,
+     14.34
+    ],
+    [
+     15.39,
+     16.77
+    ],
+    [
+     18.15,
+     18.61
+    ],
+    [
+     19.64,
+     20.25
+    ],
+    [
+     21.28,
+     22.71
+    ],
+    [
+     24.01,
+     25.05
+    ],
+    [
+     26.42,
+     26.49
+    ],
+    [
+     26.75,
+     28.2
+    ]
+   ],
+   "kawalki_prog_012": [
+    [
+     0.27,
+     2.99
+    ],
+    [
+     3.32,
+     5.12
+    ],
+    [
+     5.49,
+     6.51
+    ],
+    [
+     7.47,
+     9.0
+    ],
+    [
+     9.97,
+     10.91
+    ],
+    [
+     11.66,
+     12.72
+    ],
+    [
+     13.43,
+     14.34
+    ],
+    [
+     15.39,
+     15.51
+    ],
+    [
+     15.71,
+     16.77
+    ],
+    [
+     18.15,
+     18.61
+    ],
+    [
+     19.64,
+     20.25
+    ],
+    [
+     21.28,
+     21.37
+    ],
+    [
+     21.58,
+     22.71
+    ],
+    [
+     24.01,
+     25.05
+    ],
+    [
+     26.42,
+     26.49
+    ],
+    [
+     26.75,
+     28.2
+    ]
+   ],
+   "uwagi": "Dogrywka do f3, jedno wywolanie. Komplet fraz wg transkrypcji, bez szeptu; dluzsze niz oczekiwane 12-22 s (pauzy ok. 1 s - przyciac przy montazu). Frazy 1 i 2 zlane w jeden kawalek; 26.42-26.49 to krotki dzwiek. Odsluchac: 'torbe za nogami' i 'za kim' (transkrypcja: 'torebe z nogami', 'z jakim'). Instrukcja stylu podana w tekscie."
   }
  }
 }
