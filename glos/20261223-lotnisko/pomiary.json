@@ -708,6 +708,196 @@
     ]
    ],
    "uwagi": "Pierwsza proba, zapas: za dluga (dlugie przerwy i drobne dzwieki), ale frazy dobrze rozdzielone."
+  },
+  "f4b.wav": {
+   "dlugosc_s": 20.08,
+   "rms_dbfs": -18.6,
+   "szczyt_dbfs": -1.9,
+   "cisza_na_poczatku_s": 0.24,
+   "kawalki_oczekiwane": 13,
+   "kawalki_liczba": 13,
+   "kawalki": [
+    [
+     0.24,
+     1.14
+    ],
+    [
+     1.74,
+     3.03
+    ],
+    [
+     3.63,
+     4.51
+    ],
+    [
+     5.19,
+     5.84
+    ],
+    [
+     6.45,
+     6.79
+    ],
+    [
+     7.66,
+     8.38
+    ],
+    [
+     9.26,
+     10.25
+    ],
+    [
+     11.02,
+     11.58
+    ],
+    [
+     12.38,
+     13.1
+    ],
+    [
+     13.79,
+     14.71
+    ],
+    [
+     15.52,
+     16.18
+    ],
+    [
+     17.04,
+     17.7
+    ],
+    [
+     18.62,
+     19.72
+    ]
+   ],
+   "kawalki_prog_012": [
+    [
+     0.24,
+     1.14
+    ],
+    [
+     1.74,
+     3.03
+    ],
+    [
+     3.63,
+     4.51
+    ],
+    [
+     5.19,
+     5.84
+    ],
+    [
+     6.45,
+     6.79
+    ],
+    [
+     7.66,
+     8.38
+    ],
+    [
+     9.26,
+     10.25
+    ],
+    [
+     11.02,
+     11.58
+    ],
+    [
+     12.38,
+     13.1
+    ],
+    [
+     13.79,
+     14.71
+    ],
+    [
+     15.52,
+     16.18
+    ],
+    [
+     17.04,
+     17.7
+    ],
+    [
+     18.62,
+     19.72
+    ]
+   ],
+   "uwagi": "Dogrywka do f4: frazy rozdzielone. Instrukcja stylu podana w tekscie (model nie przyjmuje speech_metadata)."
+  },
+  "pytania.wav": {
+   "dlugosc_s": 16.56,
+   "rms_dbfs": -18.3,
+   "szczyt_dbfs": -1.8,
+   "cisza_na_poczatku_s": 0.28,
+   "kawalki_oczekiwane": 7,
+   "kawalki_liczba": 7,
+   "kawalki": [
+    [
+     0.28,
+     2.24
+    ],
+    [
+     2.98,
+     4.9
+    ],
+    [
+     5.75,
+     7.84
+    ],
+    [
+     8.72,
+     10.15
+    ],
+    [
+     11.07,
+     12.01
+    ],
+    [
+     12.79,
+     14.16
+    ],
+    [
+     15.16,
+     16.17
+    ]
+   ],
+   "kawalki_prog_012": [
+    [
+     0.28,
+     2.24
+    ],
+    [
+     2.98,
+     4.9
+    ],
+    [
+     5.75,
+     7.84
+    ],
+    [
+     8.72,
+     10.15
+    ],
+    [
+     11.07,
+     12.01
+    ],
+    [
+     12.79,
+     13.24
+    ],
+    [
+     13.37,
+     14.16
+    ],
+    [
+     15.16,
+     16.17
+    ]
+   ],
+   "uwagi": "Pytania z intonacja rosnaca. Instrukcja stylu podana w tekscie."
   }
  }
 }
