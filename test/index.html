@@ -1,0 +1,315 @@
+<!doctype html><html lang=pl><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400..800&display=swap"><style>:root{--ease-out:cubic-bezier(.23,1,.32,1);--night:#14213D;--cream:#FFF8EC;--sun:#F9C7C1;--spacing-margin:1rem;--spacing-page:80rem;--font-heading:Anton,sans-serif}*{box-sizing:border-box}body{margin:0;font-family:Manrope,sans-serif;background:#14213D;color:#14213D;line-height:1.5}h1,h2,p{margin:0}.block{display:block}img{display:block}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pf-btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:0 2.125rem;border-radius:999px;background:var(--sun);color:var(--night);font-weight:800;text-decoration:none}@media(min-width:768px){:root{--spacing-margin:2.5rem}}.x{height:120vh;background:#14213D}</style><body><style>.op{position:relative;height:100svh;min-height:38rem;color:var(--cream)}
+  .op__pin{position:sticky;top:0;height:100svh;min-height:38rem;overflow:hidden;container-type:size;background:#5E4C40}
+  .op__stage{position:absolute;inset:0;--sw:max(100cqw,177.78cqh);--sh:calc(var(--sw)*.5625);--x:clamp(100cqw - var(--sw),50cqw - var(--sw)*.4875,0px);--y:calc((100cqh - var(--sh))*.42)}
+  .op__set{position:absolute;width:var(--sw);height:var(--sh);left:var(--x);top:var(--y);transform-origin:52% 66%}
+  .op__set img{position:absolute;max-width:none;display:block}
+  .op__set .plate{inset:0;width:100%;height:100%}
+  .op__set .case{left:56.452%;top:10.036%;width:18.952%;height:auto}
+  .op__set .bag{left:33.5%;top:32.5%;height:72%;width:auto}
+  .op__word{position:absolute;left:calc(var(--x) + var(--sw)*.4875);top:5.5rem;translate:-50% 0;font-family:var(--font-heading);font-size:min(calc(var(--sw)*.2156),44cqh);line-height:1;white-space:nowrap;color:#FFF3E2;user-select:none}
+  .op__corner{position:absolute;top:4.25rem;margin:0;font-size:.8125rem;font-weight:600;line-height:1.4;color:var(--night);font-variant-numeric:tabular-nums}
+  .op__corner--l{left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin))}
+  .op__corner--r{right:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));text-align:end}
+  .op__say{position:absolute;left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));bottom:clamp(2rem,6cqh,3.5rem);width:min(25rem,30cqw)}
+  .op__say h1{margin:0 0 .75rem;font-family:inherit;font-weight:800;font-size:clamp(1.5rem,2.15cqw,2.125rem);line-height:1.22;letter-spacing:-.015em;text-wrap:balance}
+  .op__say p{margin:0 0 1.5rem;font-size:1.0625rem;line-height:1.5;text-wrap:pretty}
+  @media (max-aspect-ratio:11/10){
+    .op,.op__pin{background:var(--cream)}
+    .op__stage{--ph:calc(100cqh - 15.25rem);--sw:max(100cqw,var(--ph)*1.7778);--x:calc(50cqw - var(--sw)*.563);--y:0px;bottom:auto;height:var(--ph);overflow:hidden}
+    .op__set .bag{top:30.5%}
+    .op__word{left:50cqw;top:5.625rem;font-size:27cqw}
+    .op__corner{top:4rem;font-size:.75rem}
+    .op__say{left:var(--spacing-margin);right:var(--spacing-margin);width:auto;bottom:1rem;color:var(--night)}
+    .op__say h1{font-size:clamp(1.375rem,6cqw,2.25rem);margin-bottom:.5rem;max-width:22em}
+    .op__say p{margin-bottom:.875rem;font-size:.9375rem}
+    .op__say .pf-btn{width:100%;min-height:3.25rem}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    @keyframes op-word-in{from{transform:translateY(24%)}}
+    @keyframes op-bag-in{from{transform:translateX(-5%) rotate(-3deg)}}
+    .op__word span{display:block;animation:op-word-in .9s var(--ease-out) both}
+    .op__set .bag{transform-origin:45% 82%;animation:op-bag-in .9s var(--ease-out) both}
+    @supports (animation-timeline:view()){
+      @keyframes op-near{to{transform:scale(1.34)}}
+      @keyframes op-sink{to{transform:translateY(46cqh) scale(1.12)}}
+      @keyframes op-away{to{opacity:0;visibility:hidden}}
+      .op{height:180svh;view-timeline:--op block}
+      .op__set,.op__word,.op__corner,.op__say{animation:op-near linear both;animation-timeline:--op;animation-range:contain 0% contain 100%}
+      .op__word{animation-name:op-sink}
+      @media (min-aspect-ratio:11/10){
+        .op__say,.op__corner{animation-name:op-away;animation-range:contain 10% contain 42%}
+      }
+      @media (max-aspect-ratio:11/10){
+        @keyframes op-sink-m{to{transform:translateY(40cqh)}}
+        .op{height:140svh}
+        .op__word{animation-name:op-sink-m}
+        .op__say{animation:none}
+        .op__corner{animation-name:op-away;animation-range:contain 10% contain 60%}
+      }
+    }
+  }</style><section class="op " >
+  <div class="op__pin">
+    <div class="op__stage" aria-hidden="true">
+      <div class="op__set"><img class="plate" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_lotnisko2.jpg?v=1&width=2480" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_lotnisko2.jpg?v=1&width=1200 1200w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_lotnisko2.jpg?v=1&width=1800 1800w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_lotnisko2.jpg?v=1&width=2480 2480w" sizes="(max-aspect-ratio:11/10) 118svh, max(100vw,178svh)" width="2480" height="1395" alt="" fetchpriority="high"></div>
+      <div class="op__word"><span>PODFOTEL</span></div>
+      <div class="op__set"><img class="case" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_walizka2.webp?v=1&width=470" width="470" height="1190" alt=""><img class="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_plecak.webp?v=1&width=1155" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_plecak.webp?v=1&width=640 640w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_plecak.webp?v=1&width=1155 1155w" sizes="(max-aspect-ratio:11/10) 42svh, 60svh" width="1155" height="1410" alt="" fetchpriority="high"></div>
+    </div>
+    <p class="op__corner op__corner--l">Warszawa 52,23° N 21,01° E</p>
+    <p class="op__corner op__corner--r" >Dziś zachód słońca 15:25</p>
+    <div class="op__say">
+      <h1>Plecak na samolot, który leci pod fotelem, a nie w luku.</h1><p>40 × 30 × 20 cm, 179 zł plus dostawa. Jesteśmy jeszcze przed premierą.</p>
+      <a class="pf-btn" href="#kolory">Zobacz 5 kolorów</a>
+    </div>
+  </div>
+</section>
+<script type="module" src="./s-pf-open.js"></script>
+
+<style>s-pf-worlds{display:block;position:relative;height:100vh;height:100lvh}
+  s-pf-worlds[data-long]{height:800vh;height:800lvh}
+  .w{position:sticky;top:0;height:100vh;height:100lvh;min-height:34rem;overflow:hidden;color:#fff;background:#1D5638;--b:min(92svh,64vw);--low:0px;--lean:calc(max(100vh,34rem)*.5)}
+  @supports (height:100lvh){.w{--low:calc(100lvh - 100svh);--lean:calc(max(100lvh,34rem)*.5)}}
+  .w__world,.w__push{position:absolute;inset:0 calc(var(--lean)*-1) 0 0;overflow:hidden;visibility:hidden;will-change:transform;transform-origin:0 0}
+  .w__in{position:absolute;inset:0 var(--lean) 0 0;will-change:transform;transform-origin:0 0}
+  .w__world:first-child{visibility:visible}
+  .w__word{position:absolute;left:50%;top:39.5%;transform:translate(-50%,-50%);will-change:transform;font-family:var(--font-heading);line-height:1;white-space:nowrap;font-size:min(var(--fs),54svh);color:var(--word);letter-spacing:-.01em;user-select:none}
+  .w__bag{position:absolute;left:50%;top:50%;width:var(--b);height:var(--b);margin:calc(var(--b)*-.515) 0 0 calc(var(--b)*-.5);will-change:transform}
+  .w__bag img{width:100%;height:100%;object-fit:contain}
+  .w__bag::before{content:"";position:absolute;left:12%;right:14%;bottom:4%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),transparent)}
+  .w__seam{position:absolute;top:-10%;left:0;width:3px;height:120%;background:#fff;opacity:0;will-change:transform}
+  .w__things{position:absolute;inset:0;pointer-events:none}
+  .w__things img{position:absolute;height:auto;filter:drop-shadow(0 1rem 1rem rgba(10,8,30,.4));will-change:transform}
+  .w__things img:nth-child(1){left:78%;top:19%;width:clamp(3rem,5.6vw,6rem);--r:24deg;--k:1.3}
+  .w__things img:nth-child(2){left:68.5%;top:60%;width:clamp(5rem,10vw,10.5rem);--r:-13deg;--k:.8}
+  .w__things img:nth-child(3){left:26.5%;top:50%;width:clamp(2.75rem,4.8vw,5rem);--r:-28deg;--k:1.7}
+  .w__things img:nth-child(4){left:62%;top:3%;width:clamp(4rem,7vw,7.5rem);--r:16deg;--k:2;filter:blur(3px)}
+  .w__things img:nth-child(5){left:13%;top:8%;width:clamp(7rem,14vw,15rem);--r:-16deg;--k:1}
+  .w__macro{position:absolute;max-width:none;object-fit:cover;left:0;top:0;width:var(--m);height:calc(var(--m)/1.5);transform-origin:0 0;visibility:hidden;will-change:transform,opacity}
+  .w__push img{--pw:max(112vw,164vh);--ph:calc(var(--pw)/1.5);position:absolute;width:var(--pw);height:var(--ph);max-width:none;left:clamp(100% - var(--pw),50% - var(--pw)*.39,0px);top:clamp(100% - var(--ph),36% - var(--ph)*.464,0px);transform-origin:39% 46.4%;object-fit:cover;will-change:transform}
+  .w__veil{position:absolute;inset:0;opacity:0;background:rgba(12,16,12,.42)}
+  .w__star{position:absolute;inset:0;opacity:0;visibility:hidden;background:#14213D;overflow:hidden}
+  .w__star img{position:absolute;max-width:none}
+  .w__star .sky{left:-6%;top:-12%;width:112%;height:124%;object-fit:cover;object-position:50% 30%;will-change:transform}
+  .w__star .cloud{will-change:transform;width:max(62vw,34rem);height:auto;left:-9%;bottom:-13%}
+  .w__star .cloud+.cloud{left:auto;right:-14%;bottom:-19%;width:max(72vw,40rem)}
+  .w__star .bag{left:50%;top:50%;width:var(--b);height:var(--b);margin:calc(var(--b)*-.5) 0 0 calc(var(--b)*-.5);object-fit:contain;will-change:transform}
+  .w__five{position:absolute;left:0;right:0;top:clamp(2.75rem,6svh,4.5rem);text-align:center;font-family:var(--font-heading);text-transform:uppercase;font-size:min(17.4vw,46svh);line-height:1.24;color:#FFF3DF;white-space:nowrap;will-change:transform}
+  .w__cap--star{text-align:center;bottom:calc(clamp(1.25rem,4svh,2.5rem) + var(--low))}
+  .w .w__cap--star p{max-width:none;margin:0;font-weight:700;font-size:clamp(1.125rem,1.6vw,1.5rem);line-height:1.4}
+  .w__cap{position:absolute;left:0;right:0;bottom:calc(clamp(2rem,7svh,4.5rem) + var(--low));max-width:var(--spacing-page);margin-inline:auto;padding-inline:var(--spacing-margin);visibility:hidden}
+  .w__cap[data-on]{visibility:visible}
+  .w .w__cap h2{text-transform:uppercase;font-size:clamp(2.75rem,8.6vw,8.25rem);line-height:1.2;max-width:11em}
+  .w__cap p{margin:.25rem 0 0;font-size:clamp(1.0625rem,1.5vw,1.375rem);line-height:1.45;max-width:30rem}
+  @media (prefers-reduced-motion:no-preference){
+    @keyframes w-word{from{translate:0 34%;opacity:0}}
+    @keyframes w-bag{from{scale:.72;translate:0 14%;opacity:0}}
+    @keyframes w-item{from{scale:.2;opacity:0}}
+    .w__world:first-child .w__word{animation:w-word 1s var(--ease-out) .05s both}
+    .w__world:first-child .w__bag img{animation:w-bag 1.1s var(--ease-out) .15s both}
+    .w__things img{animation:w-item .9s var(--ease-out) calc(.45s + var(--k)*.12s) both}
+  }
+  .w__ui{position:absolute;inset:0 0 var(--low);max-width:var(--spacing-page);margin-inline:auto;padding:0 var(--spacing-margin) clamp(1.5rem,4svh,2.75rem);pointer-events:none}
+  .w__say{position:absolute;left:var(--spacing-margin);bottom:clamp(1.5rem,4.5svh,3rem);width:min(21rem,26vw);display:grid}
+  .w__say>div{grid-area:1/1;align-self:end;visibility:hidden}
+  .w__say>div[data-on]{visibility:visible}
+  .w h2{font-family:var(--font-heading);font-weight:400;font-size:clamp(2rem,3.1vw,2.875rem);line-height:1.14;margin:0;text-wrap:balance}
+  .w__say p{margin:.625rem 0 0;font-size:1.0625rem;line-height:1.5;text-wrap:pretty}
+  .w__say .pf-btn{margin-top:1.25rem;pointer-events:auto}
+  .w__info{position:absolute;right:var(--spacing-margin);bottom:clamp(1.5rem,4.5svh,3rem);text-align:end;font-size:1.0625rem;line-height:1.5}
+  .w__info b{display:block}
+  .w__info strong{display:block;font-family:var(--font-heading);font-weight:400;font-size:clamp(2.5rem,4.4vw,4rem);line-height:1.15}
+  .w__dots{position:absolute;left:50%;bottom:clamp(.75rem,2.2svh,1.5rem);transform:translateX(-50%);display:flex;gap:.125rem;border:0;margin:0;padding:.25rem;pointer-events:auto}
+  .w__dots label{position:relative;display:grid;place-items:center;width:3rem;height:3.25rem;cursor:pointer}
+  .w__dots img{width:2.625rem;height:2.625rem;object-fit:contain;transition:transform .35s var(--ease-out)}
+  .w__dots input:checked+img{transform:translateY(-.375rem) scale(1.32)}
+  .w__dots label::after{content:"";position:absolute;bottom:0;width:.375rem;height:.375rem;border-radius:50%;background:#fff;opacity:0;transition:opacity .2s}
+  .w__dots label:has(:checked)::after{opacity:1}
+  .w__dots label:has(:focus-visible){outline:3px solid #fff;outline-offset:-2px;border-radius:.75rem}
+  .w-green{background:#1D5638;--word:#DCEBC4}
+  .w-pink{background:#B8325A;--word:#FFE1E2}
+  .w-beige{background:#B0552B;--word:#FFEBC9}
+  .w-black{background:#0E6660;--word:#FFD3AE}
+  .w-grey{background:#1F5F92;--word:#E2F4FD}
+  @media (max-width:767px){
+    .w{--b:min(55svh,116vw)}
+    .w__things img,.w__things img:nth-child(4){filter:none}
+    .w__macro{width:calc(var(--m)*.4487)}
+    .w__push img{width:calc(var(--pw)*.4487);left:calc(50% - var(--pw)*.22435);transform-origin:50% 46.4%}
+    .w__word{top:20.5%;font-size:min(calc(var(--fs)*1.26),40svh)}
+    .w__things img:nth-child(1){left:86%;top:43%}.w__things img:nth-child(2){left:-5%;top:52%}.w__things img:nth-child(3){left:84%;top:27%}.w__things img:nth-child(4){left:60%;top:6%}.w__things img:nth-child(5){left:-9%;top:8%}
+    .w .w__cap h2{font-size:clamp(2.75rem,14.5vw,4.25rem)}.w__five{font-size:28.5vw;line-height:1.16;top:4.25rem}.w__five span{display:block}.w__star .cloud{bottom:-4%}.w__star .cloud+.cloud{bottom:-8%}.w__cap{bottom:calc(3.5rem + var(--low))}.w__cap--star{bottom:calc(1.75rem + var(--low))}
+    .w__bag{top:43.5%}
+    .w__say{right:var(--spacing-margin);width:auto;bottom:5rem}
+    .w__say p{font-size:1rem;max-width:19rem}
+    .w__say .pf-btn{margin-top:.875rem;min-height:3rem}
+    .w h2{font-size:1.875rem}
+    .w__info{bottom:5rem;font-size:.875rem}.w__info b,.w__info span{display:none}.w__info strong{font-size:2.125rem;line-height:3rem}
+    .w__dots{bottom:.625rem}
+  }</style><section class="" >
+  <s-pf-worlds>
+    <div class="w">
+      <div data-worlds aria-hidden="true"><div class="w__world w-pink" style="--fs:35.2vw">
+            <div class="w__in"><div class="w__word">NICEA</div>
+            <div class="w__bag"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=700 700w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=1100 1100w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=1600 1600w" sizes="(min-width:768px) 64vw, 90vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"></div></div>
+          </div><div class="w__world w-beige" style="--fs:44.0vw">
+            <div class="w__in"><div class="w__word">RZYM</div>
+            <div class="w__bag"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=700 700w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=1100 1100w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=1600 1600w" sizes="(min-width:768px) 64vw, 90vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"></div></div>
+          </div><div class="w__world w-black" style="--fs:29.3vw">
+            <div class="w__in"><div class="w__word">BERLIN</div>
+            <div class="w__bag"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=700 700w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=1100 1100w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=1600 1600w" sizes="(min-width:768px) 64vw, 90vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"></div></div>
+          </div><div class="w__world w-grey" style="--fs:29.3vw">
+            <div class="w__in"><div class="w__word">LONDYN</div>
+            <div class="w__bag"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=700 700w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=1100 1100w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=1600 1600w" sizes="(min-width:768px) 64vw, 90vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"></div></div>
+          </div><div class="w__world w-green" style="--fs:29.3vw">
+            <div class="w__in"><div class="w__word">MADERA</div>
+            <div class="w__bag"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=700 700w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=1100 1100w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=1600 1600w" sizes="(min-width:768px) 64vw, 90vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"></div></div>
+          </div><div class="w__things"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/rz_termos.png?v=1&width=420" width="255" height="847" alt=""><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/rz_aparat.png?v=1&width=420" width="511" height="516" alt=""><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/rz_myszka.png?v=1&width=420" width="284" height="259" alt=""><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/rz_powerbank.png?v=1&width=420" width="541" height="194" alt=""><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/rz_notesy.png?v=1&width=420" width="1162" height="542" alt=""></div><picture><source media="(max-width:767px)" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfz_zamek.png?v=1&width=1120&crop=region&crop_left=624&crop_top=0&crop_width=1120&crop_height=1664&quality=95"><img class="w__macro" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfz_zamek.png?v=1&width=2496&quality=95" width="2496" height="1664" alt="" loading="lazy" decoding="async"></picture>
+        <div class="w__push"><div class="w__in"><picture><source media="(max-width:767px)" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfz_klamra2.jpg?v=1&width=1120&crop=region&crop_left=414&crop_top=0&crop_width=1120&crop_height=1664&quality=95"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfz_klamra2.jpg?v=1&width=2496&quality=95" width="2496" height="1664" alt="" loading="lazy" decoding="async"></picture></div></div>
+        <div class="w__star">
+          <img class="sky" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_macro.jpg?v=1&width=2600&crop=region&crop_left=0&crop_top=1672&crop_width=2600&crop_height=1734" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_macro.jpg?v=1&width=1300&crop=region&crop_left=0&crop_top=1672&crop_width=2600&crop_height=1734 1300w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_macro.jpg?v=1&width=2600&crop=region&crop_left=0&crop_top=1672&crop_width=2600&crop_height=1734 2600w" sizes="(min-width:768px) 112vw, 100vw" width="2600" height="1734" alt="" loading="lazy" decoding="async">
+          <div class="w__five"><span>Pięć</span> <span>kolorów</span></div><img class="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=600 600w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=1100 1100w" sizes="(min-width:768px) 64vw, 48vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"><img class="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=600 600w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=1100 1100w" sizes="(min-width:768px) 64vw, 48vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"><img class="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=600 600w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=1100 1100w" sizes="(min-width:768px) 64vw, 48vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"><img class="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=600 600w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=1100 1100w" sizes="(min-width:768px) 64vw, 48vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"><img class="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=1100" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=600 600w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=1100 1100w" sizes="(min-width:768px) 64vw, 80vw" width="1100" height="1100" alt="" loading="lazy" decoding="async"><img class="cloud" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_chmura.webp?v=1&width=1330" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_chmura.webp?v=1&width=800 800w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_chmura.webp?v=1&width=1330 1330w" sizes="(min-width:768px) 72vw, 100vw" width="1330" height="734" alt="" loading="lazy" decoding="async"><img class="cloud" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_chmura.webp?v=1&width=1330" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_chmura.webp?v=1&width=800 800w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_chmura.webp?v=1&width=1330 1330w" sizes="(min-width:768px) 72vw, 100vw" width="1330" height="734" alt="" loading="lazy" decoding="async"></div>
+        <div class="w__veil"></div>
+        <div class="w__seam"></div>
+      </div>
+      <div class="w__cap"><h2>Złapiesz bez patrzenia</h2><p>Suwaki mają długie uchwyty na sznurku, więc łatwo je znaleźć w kolejce do kontroli.</p></div>
+      <div class="w__cap"><h2>Ściśniesz, gdy pusty</h2><p>Klamry po bokach zbierają materiał, żeby nic nie latało w środku.</p></div>
+      <div class="w__cap w__cap--star"><h2 class="sr-only">Pięć kolorów</h2><p>Jeden rozmiar: 40 × 30 × 20 cm</p></div>
+      <div class="w__ui">
+        <div class="w__info"><b>Plecak kabinowy</b><span>40 × 30 × 20 cm</span><strong>179 zł</strong></div>
+        <div class="w__say"><div data-on><h2>Różowy do Nicei</h2><p>Strój, krem i książka, której i tak nie skończysz.</p><a class="pf-btn" href="#rozowy">Zobacz różowy plecak</a></div><div ><h2>Beżowy do Rzymu</h2><p>Trzy koszulki, wygodne buty i miejsce na makaron w drodze powrotnej.</p><a class="pf-btn" href="#bezowy">Zobacz beżowy plecak</a></div><div ><h2>Czarny do Berlina</h2><p>Koncert, bluza, słuchawki. Wracasz rano pierwszym lotem.</p><a class="pf-btn" href="#czarny">Zobacz czarny plecak</a></div><div ><h2>Szary do Londynu</h2><p>Służbowo. Laptop jedzie przy plecach, koszula na wierzchu.</p><a class="pf-btn" href="#szary">Zobacz szary plecak</a></div><div ><h2>Zielony na Maderę</h2><p>Kurtka, bidon i buty na zmianę. Reszta zostaje w domu.</p><a class="pf-btn" href="#zielony">Zobacz zielony plecak</a></div></div>
+        <fieldset class="w__dots"><legend class="sr-only">Kolor</legend><label title="Różowy"><span class="sr-only">Różowy</span><input class="sr-only" type="radio" name="pf-world" value="0" checked><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=120" width="60" height="60" alt=""></label><label title="Beżowy"><span class="sr-only">Beżowy</span><input class="sr-only" type="radio" name="pf-world" value="1" ><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=120" width="60" height="60" alt=""></label><label title="Czarny"><span class="sr-only">Czarny</span><input class="sr-only" type="radio" name="pf-world" value="2" ><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=120" width="60" height="60" alt=""></label><label title="Szary"><span class="sr-only">Szary</span><input class="sr-only" type="radio" name="pf-world" value="3" ><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=120" width="60" height="60" alt=""></label><label title="Zielony"><span class="sr-only">Zielony</span><input class="sr-only" type="radio" name="pf-world" value="4" ><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=120" width="60" height="60" alt=""></label></fieldset>
+      </div>
+    </div>
+  </s-pf-worlds>
+</section>
+<script type="module" src="./s-pf-worlds.js"></script>
+
+<style>s-pf-films{display:block;position:relative}
+  .fm{position:relative;height:100vh;height:100lvh;min-height:34rem;--low:0px;--lean:calc(max(100vh,34rem)*.5)}
+  s-pf-films[data-long] .fm{height:calc(var(--len)*1vh);margin-top:-100vh}
+  @supports (height:100lvh){.fm{--low:calc(100lvh - 100svh);--lean:calc(max(100lvh,34rem)*.5)}s-pf-films[data-long] .fm{height:calc(var(--len)*1lvh);margin-top:-100lvh}}
+  .fm__pin{position:sticky;top:0;height:100vh;height:100lvh;min-height:34rem;overflow:hidden;will-change:transform}
+  .fm__cut{position:absolute;inset:0 calc(var(--lean)*-1) 0 0;overflow:hidden;background:var(--bg);transform-origin:0 0;will-change:transform}
+  .fm__in{position:absolute;inset:0 var(--lean) 0 0;container-type:size;transform-origin:0 0;will-change:transform}
+  .fm__set{--sw:max(100cqw,177.78cqh);--sh:calc(var(--sw)*.5625);position:absolute;width:var(--sw);height:var(--sh);left:clamp(100cqw - var(--sw),50cqw - var(--sw)*var(--fx),0px);top:clamp(100cqh - var(--sh),50cqh - var(--sh)*var(--fy),0px);transform-origin:calc(var(--fx)*100%) calc(var(--fy)*100%);will-change:transform}
+  .fm__set img{position:absolute;max-width:none;display:block}
+  .fm__set [data-hide]{visibility:hidden}
+  .fm__shade{position:absolute;inset:0;background:var(--shade,none)}
+  .fm__edge{position:absolute;left:0;top:-10%;width:6px;height:120%;background:#fff;opacity:0;transform-origin:50% 50%}
+  .fm__say{position:absolute;left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));bottom:calc(clamp(2rem,7cqh,4.5rem) + var(--low));width:min(27rem,30cqw);display:grid;color:var(--ink,#FFF8EC)}
+  .fm__say>div{grid-area:1/1;align-self:end}
+  .fm__say h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.75rem,5.4cqw,5.5rem);line-height:1.2;margin:0;text-wrap:balance}
+  .fm__say p{margin:.5rem 0 0;font-size:clamp(1.0625rem,1.35cqw,1.25rem);line-height:1.5;text-wrap:pretty;max-width:25rem}
+  s-pf-films[data-long] .fm__say>div{visibility:hidden}
+  s-pf-films[data-long] .fm__say>div[data-on]{visibility:visible}
+  .fm__say>div+div{visibility:hidden}
+  .fm__list{position:absolute;left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));bottom:calc(clamp(1.5rem,5cqh,3.25rem) + var(--low));margin:0;padding:0;list-style:none;color:#14213D;font-weight:700;font-size:clamp(1rem,1.2cqw,1.25rem);line-height:1.6}
+  .fm__list li{opacity:.62;transition:opacity .25s ease,transform .5s var(--ease-out);transform-origin:0 50%}
+  .fm__list li[data-on]{opacity:1}
+  .fm--pack{--fx:.475;--fy:.56;--bg:#E6A183;--ink:#14213D}
+  .fm--lap{--fx:.55;--fy:.55;--bg:#2A6C8D}
+  .fm--gate{--fx:.655;--fy:.5;--bg:#4A382D;--shade:linear-gradient(78deg,rgba(38,26,18,.78),rgba(38,26,18,.4) 32%,transparent 54%)}
+  .fm--seat{--fx:.5;--fy:.7;--bg:#161a1f;--shade:linear-gradient(60deg,rgba(12,9,20,.78),rgba(12,9,20,.3) 30%,transparent 50%)}
+  .fm__lap{position:absolute;left:50%;top:0;width:26.5%;height:55.6%;clip-path:polygon(0 0,100% 0,100% 100%,41.13% 91.55%,39.25% 91%,31.32% 88.67%,24.9% 85.25%,18.87% 82.55%,11.32% 82.55%,0 73.74%)}
+  .fm__bag{position:absolute;inset:0;transform-origin:52.5% 30.6%;will-change:transform}
+  .fm__bag::before{content:"";position:absolute;left:29%;top:80%;width:42%;height:16%;border-radius:50%;background:radial-gradient(closest-side,rgba(8,6,6,.78),rgba(8,6,6,.4) 55%,transparent)}
+  .fm__hand{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+  .fm__set [data-l]{will-change:transform,opacity}
+  @media (min-width:768px){
+    .fm--pack .fm__set{--sw:max(118cqw,177.78cqh);left:clamp(100cqw - var(--sw),57cqw - var(--sw)*var(--fx),0px)}
+    .fm--seat .fm__set{--sw:max(121cqw,177.78cqh);left:clamp(100cqw - var(--sw),61cqw - var(--sw)*var(--fx),0px)}
+    .fm--lap .fm__say,.fm--seat .fm__say{width:22.5cqw}
+    .fm--lap .fm__say h2{font-size:clamp(2.5rem,4.6cqw,4.75rem)}
+    .fm--pack .fm__say{width:24cqw;bottom:calc(clamp(1.5rem,5cqh,3.25rem) + clamp(13rem,16.6cqw,17rem) + var(--low))}
+    .fm--pack .fm__say h2{font-size:clamp(2.5rem,4.7cqw,5rem)}
+  }
+  @media (max-width:767px){
+    .fm--pack .fm__set{--sw:205cqw;top:calc(53cqh - var(--sh)/2)}.fm--pack{--up:#E6A183;--dn:#FDB898;--bg:linear-gradient(var(--up) 60%,var(--dn) 60%)}
+    .fm__set::before,.fm__set::after{content:"";position:absolute;z-index:1;left:-1px;right:-1px;height:14%}
+    .fm__set::before{top:-1px;background:linear-gradient(var(--up),transparent)}
+    .fm__set::after{bottom:-1px;background:linear-gradient(transparent,var(--dn))}
+    .fm--pack .fm__set>img:first-of-type{z-index:-2}.fm--pack .fm__set::before{z-index:-1}
+    .fm--gate .fm__set::before,.fm--gate .fm__set::after{content:none}
+    .fm--lap .fm__set{--sw:285cqw;top:calc(60cqh - var(--sh)/2)}.fm--lap{--up:#2A6C8D;--dn:#35769A;--bg:linear-gradient(var(--up) 60%,var(--dn) 60%)}
+    .fm--seat .fm__set{--sw:248cqw;top:calc(66cqh - var(--sh)/2)}.fm--seat{--up:#12151B;--dn:#6A5747;--bg:linear-gradient(var(--up) 60%,var(--dn) 60%);--shade:none}
+    .fm--gate{--shade:linear-gradient(transparent 48%,rgba(38,26,18,.88) 80%)}
+    .fm__say{left:var(--spacing-margin);right:var(--spacing-margin);width:auto;bottom:auto;top:6rem}
+    .fm__say>div{align-self:start}
+    .fm--gate .fm__say{top:auto;bottom:calc(2.75rem + var(--low))}
+    .fm__say h2{font-size:clamp(2.5rem,13cqw,4rem)}
+    .fm__say p{font-size:1.0625rem}
+    .fm__list{left:var(--spacing-margin);right:var(--spacing-margin);bottom:calc(2.5rem + var(--low));text-align:start;display:flex;flex-wrap:wrap;gap:0 .875rem;font-size:1.0625rem}
+  }</style><section class="" >
+  <s-pf-films>
+    <div class="fm fm--pack" data-scene="pack" style="--len:560">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="a"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_pack2.jpg?v=1&width=1400&crop=region&crop_left=0&crop_top=0&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><img data-l="in_laptop" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=306&crop=region&crop_left=0&crop_top=2262&crop_width=306&crop_height=156" width="306" height="156" alt="" loading="lazy" decoding="async" style="left:45.037%;top:36.928%;width:11.25%;height:10.196%;"><img data-l="in_sweter" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=446&crop=region&crop_left=312&crop_top=2262&crop_width=446&crop_height=152" width="446" height="152" alt="" loading="lazy" decoding="async" style="left:40.257%;top:69.477%;width:16.397%;height:9.935%;"><img data-l="in_koszulki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=465&crop=region&crop_left=2365&crop_top=1963&crop_width=465&crop_height=157" width="465" height="157" alt="" loading="lazy" decoding="async" style="left:39.669%;top:63.333%;width:17.096%;height:10.261%;"><img data-l="in_buty" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=375&crop=region&crop_left=1984&crop_top=1963&crop_width=375&crop_height=179" width="375" height="179" alt="" loading="lazy" decoding="async" style="left:40.772%;top:55.359%;width:13.787%;height:11.699%;"><img data-l="in_kosmetyczka" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=244&crop=region&crop_left=1246&crop_top=1963&crop_width=244&crop_height=255" width="244" height="255" alt="" loading="lazy" decoding="async" style="left:40.699%;top:40.065%;width:8.971%;height:16.667%;"><img data-l="in_sluchawki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=204&crop=region&crop_left=813&crop_top=1963&crop_width=204&crop_height=261" width="204" height="261" alt="" loading="lazy" decoding="async" style="left:48.787%;top:42.157%;width:7.5%;height:17.059%;"><img data-l="in_termos" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=79&crop=region&crop_left=971&crop_top=1137&crop_width=79&crop_height=327" width="79" height="327" alt="" loading="lazy" decoding="async" style="left:53.934%;top:44.902%;width:2.904%;height:21.373%;"><img data-l="pk_laptop" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=493&crop=region&crop_left=1297&crop_top=1137&crop_width=493&crop_height=321" width="493" height="321" alt="" loading="lazy" decoding="async" style="left:17.206%;top:50.261%;width:18.125%;height:20.98%;"><img data-l="pk_sweter" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=459&crop=region&crop_left=506&crop_top=1137&crop_width=459&crop_height=359" width="459" height="359" alt="" loading="lazy" decoding="async" style="left:18.382%;top:20.654%;width:16.875%;height:23.464%;"><img data-l="pk_koszulki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=405&crop=region&crop_left=0&crop_top=1963&crop_width=405&crop_height=293" width="405" height="293" alt="" loading="lazy" decoding="async" style="left:33.787%;top:9.608%;width:14.89%;height:19.15%;"><img data-l="pk_buty" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=396&crop=region&crop_left=411&crop_top=1963&crop_width=396&crop_height=286" width="396" height="286" alt="" loading="lazy" decoding="async" style="left:51.985%;top:7.843%;width:14.559%;height:18.693%;"><img data-l="pk_okulary" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=202&crop=region&crop_left=764&crop_top=2262&crop_width=202&crop_height=117" width="202" height="117" alt="" loading="lazy" decoding="async" style="left:62.647%;top:27.712%;width:7.426%;height:7.647%;"><img data-l="pk_kosmetyczka" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=270&crop=region&crop_left=1496&crop_top=1963&crop_width=270&crop_height=244" width="270" height="244" alt="" loading="lazy" decoding="async" style="left:66.029%;top:58.17%;width:9.926%;height:15.948%;"><img data-l="pk_paszport" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=206&crop=region&crop_left=1772&crop_top=1963&crop_width=206&crop_height=230" width="206" height="230" alt="" loading="lazy" decoding="async" style="left:75.404%;top:46.471%;width:7.574%;height:15.033%;"><img data-l="pk_sluchawki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=217&crop=region&crop_left=1023&crop_top=1963&crop_width=217&crop_height=258" width="217" height="258" alt="" loading="lazy" decoding="async" style="left:66.985%;top:36.797%;width:7.978%;height:16.863%;"><img data-l="pk_termos" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=235&crop=region&crop_left=1056&crop_top=1137&crop_width=235&crop_height=325" width="235" height="325" alt="" loading="lazy" decoding="async" style="left:72.5%;top:18.17%;width:8.64%;height:21.242%;"><img data-l="open" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_zamyk.jpg?v=1&width=1286&crop=region&crop_left=0&crop_top=0&crop_width=1286&crop_height=1031" width="1286" height="1031" alt="" loading="lazy" decoding="async" style="left:20.766%;top:24.516%;width:51.855%;height:73.907%;visibility:hidden"><img data-l="flapIn" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=880&crop=region&crop_left=1796&crop_top=1137&crop_width=880&crop_height=300" width="880" height="300" alt="" loading="lazy" decoding="async" style="left:23.934%;top:74.379%;width:32.353%;height:19.608%;visibility:hidden;transform-origin:0 0"><img data-l="flapEdge" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_klapa.webp?v=1&width=500&crop=region&crop_left=0&crop_top=0&crop_width=500&crop_height=820" width="500" height="820" alt="" loading="lazy" decoding="async" style="left:38.346%;top:33.072%;width:18.382%;height:53.595%;visibility:hidden;transform-origin:0 0"><img data-l="flapOut" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=500&crop=region&crop_left=0&crop_top=1137&crop_width=500&crop_height=820" width="500" height="820" alt="" loading="lazy" decoding="async" style="left:38.346%;top:33.072%;width:18.382%;height:53.595%;visibility:hidden;transform-origin:0 0"><img data-l="shut" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_zamyk.jpg?v=1&width=1286&crop=region&crop_left=1286&crop_top=0&crop_width=1286&crop_height=1031" width="1286" height="1031" alt="" loading="lazy" decoding="async" style="left:20.766%;top:24.516%;width:51.855%;height:73.907%;visibility:hidden"></div>
+        <ul class="fm__list"><li>Laptop</li><li>Sweter</li><li>Dwie koszulki</li><li>Buty</li><li>Kosmetyczka</li><li>Słuchawki i paszport</li><li>Bidon</li></ul>
+        <div class="fm__say"><div data-from="-9" data-to=".72"><h2>Tyle tu wchodzi</h2><p>Przewijaj, a sam się spakuje.</p></div><div data-from=".76" data-to="9"><h2>I zamykasz</h2><p>Zamek idzie dookoła, jak w walizce.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="fm fm--lap" data-scene="lap" style="--len:330">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="a"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_lap4.jpg?v=1&width=1400&crop=region&crop_left=0&crop_top=0&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><div class="fm__lap"><img data-l="lap" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=367&crop=region&crop_left=1658&crop_top=1068&crop_width=367&crop_height=517" width="367" height="517" alt="" loading="lazy" decoding="async" style="left:8.464%;top:46.903%;width:50.917%;height:60.775%;"></div>
+        </div>
+        <div class="fm__shade"></div>
+        <div class="fm__say"><div data-from="-9" data-to="9"><h2>Laptop ma swoją kieszeń</h2><p>Przy plecach, z osobnym zamkiem. Do kontroli wyjmujesz go bez ruszania ubrań.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="fm fm--gate" data-scene="gate" style="--len:330">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="a"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_sets.jpg?v=1&width=1400&crop=region&crop_left=2488&crop_top=1403&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><img data-l="tbag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=494&crop=region&crop_left=1158&crop_top=1068&crop_width=494&crop_height=688" width="494" height="688" alt="" loading="lazy" decoding="async" style="left:56.912%;top:17.451%;width:18.162%;height:44.967%;"><img data-l="tgrip" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=157&crop=region&crop_left=995&crop_top=1068&crop_width=157&crop_height=704" width="157" height="704" alt="" loading="lazy" decoding="async" style="left:65%;top:10.654%;width:5.772%;height:46.013%;"><img data-l="tstrap" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=156&crop=region&crop_left=1435&crop_top=1794&crop_width=156&crop_height=339" width="156" height="339" alt="" loading="lazy" decoding="async" style="left:65.037%;top:22.418%;width:5.735%;height:22.157%;"></div>
+        <div class="fm__shade"></div>
+        <div class="fm__say"><div data-from="-9" data-to="9"><h2>Siada na walizce</h2><p>Pas z tyłu nasuwasz na rączkę i przez lotnisko ciągniesz już tylko jedną rzecz.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="fm fm--seat" data-scene="seat" style="--len:360">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="a"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_sets.jpg?v=1&width=1400&crop=region&crop_left=2488&crop_top=0&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><div class="fm__bag"><img data-l="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=989&crop=region&crop_left=0&crop_top=1068&crop_width=989&crop_height=720" width="989" height="720" alt="" loading="lazy" decoding="async" style="left:31.949%;top:49.15%;width:36.36%;height:47.059%;"><img data-l="dusk" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_cien.webp?v=1&width=495&crop=region&crop_left=0&crop_top=0&crop_width=495&crop_height=360" width="495" height="360" alt="" loading="lazy" decoding="async" style="left:31.949%;top:49.15%;width:36.36%;height:47.059%;opacity:0"></div><img data-l="curtain" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=737&crop=region&crop_left=1597&crop_top=1794&crop_width=737&crop_height=322" width="737" height="322" alt="" loading="lazy" decoding="async" style="left:38.7%;top:38.105%;width:27.4%;height:21.046%;opacity:0"><img data-l="legs" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=1348&crop=region&crop_left=0&crop_top=0&crop_width=1348&crop_height=1062" width="1348" height="1062" alt="" loading="lazy" decoding="async" style="left:24.412%;top:9.412%;width:49.559%;height:69.412%;opacity:0"><div class="fm__hand"><img data-l="hand" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=1429&crop=region&crop_left=0&crop_top=1794&crop_width=1429&crop_height=456" width="1429" height="456" alt="" loading="lazy" decoding="async" style="left:-11.029%;top:52.157%;width:52.537%;height:29.804%;"></div>
+        </div>
+        <div class="fm__shade"></div>
+        <div class="fm__say"><div data-from="-9" data-to="9"><h2>I pod fotel</h2><p>40 cm w głąb, 30 wszerz, 20 w górę. Przed lotem sprawdź limit swojej linii.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+  </s-pf-films>
+</section>
+<script type="module" src="./s-pf-films.js"></script>
+
+<style>.pick{position:relative;color:#fff;background:#14213D;overflow:clip;padding:clamp(3rem,8svh,6rem) 0 clamp(2.5rem,7svh,5rem)}
+  .pick__bg{position:absolute;inset:0;opacity:0;transition:opacity .7s ease}
+  .pick__bg[data-on]{opacity:1}
+  .pick>:not(.pick__bg){position:relative}
+  .pick h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.5rem,min(6.4vw,10svh),6rem);line-height:1.22;margin:0;text-align:center;text-wrap:balance;padding-inline:var(--spacing-margin)}
+  .pick__row{--s:clamp(20rem,min(44vw,50svh),38rem);height:var(--s);margin-top:clamp(1rem,3vw,2.5rem)}
+  .pick__row button{position:absolute;left:50%;top:0;width:var(--s);height:var(--s);margin-inline-start:calc(var(--s)*-.5);padding:0;border:0;background:none;cursor:pointer;transform-origin:50% 370%;transform:rotate(calc(var(--d,0)*13.5deg)) scale(calc(1 - var(--n,0)*.035));z-index:calc(5 - var(--n,0));transition:transform .9s cubic-bezier(.22,1,.36,1)}
+  .pick__row button[data-jump]{transition:none}
+  .pick__row img{width:100%;height:100%;object-fit:contain;transform:scale(calc(1 - var(--n,0)*.13));transition:transform .9s cubic-bezier(.22,1,.36,1);filter:drop-shadow(0 1.5rem 1.25rem rgba(10,8,30,.38))}
+  .pick__row button:focus-visible{outline:3px solid #fff;outline-offset:-4px;border-radius:1.5rem}
+  .pick fieldset{border:0;margin:.5rem 0 0;padding:0;text-align:center}
+  .pick legend{margin-inline:auto;padding:0;font-weight:700;font-size:1.125rem}
+  .pick__dots{display:flex;justify-content:center;gap:.375rem;margin-top:.5rem}
+  .pick__dots label{display:grid;place-items:center;width:3rem;height:3rem;cursor:pointer}
+  .pick__dots i{width:2.125rem;height:2.125rem;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);transition:transform .16s var(--ease-out)}
+  .pick__dots label:active i{transform:scale(.92)}
+  .pick__dots input:checked+i{outline:2px solid #fff;outline-offset:3px}
+  .pick__dots input:focus-visible+i{outline:3px solid #fff;outline-offset:5px}
+  .pick__buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem 1.75rem;margin-top:1.5rem;padding-inline:var(--spacing-margin)}
+  .pick__buy strong{font-family:var(--font-heading);font-weight:400;font-size:2.75rem;line-height:1.15}
+  .pick__row button{will-change:transform}
+  @media (max-width:767px){.pick__row img{filter:none}.pick__row button{transform-origin:50% 300%}.pick__buy{gap:1rem;flex-wrap:nowrap}.pick__buy strong{font-size:2.25rem;white-space:nowrap}.pick__buy .pf-btn{flex:1;padding-inline:1rem;white-space:nowrap}}
+  @media (prefers-reduced-motion:reduce){.pick__row button,.pick__row img,.pick__bg{transition:none}}</style><section id="kolory" class="" >
+  <s-pf-pick class="pick block" data-see="Zobacz % plecak"><div class="pick__bg w-beige" ></div><div class="pick__bg w-black" ></div><div class="pick__bg w-grey" ></div><div class="pick__bg w-pink" ></div><div class="pick__bg w-green" data-on></div><h2>To który leci z Tobą?</h2>
+    <div class="pick__row"><button type="button" tabindex="-1" data-i="0" aria-label="Beżowy"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=900" width="900" height="900" alt="" loading="lazy"></button><button type="button" tabindex="-1" data-i="1" aria-label="Czarny"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=900" width="900" height="900" alt="" loading="lazy"></button><button type="button" tabindex="-1" data-i="2" aria-label="Szary"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=900" width="900" height="900" alt="" loading="lazy"></button><button type="button" tabindex="-1" data-i="3" aria-label="Różowy"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=900" width="900" height="900" alt="" loading="lazy"></button><button type="button" tabindex="-1" data-i="4" aria-label="Zielony"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=900" width="900" height="900" alt="" loading="lazy"></button></div>
+    <fieldset>
+      <legend>Kolor: <span data-name>Zielony</span></legend>
+      <div class="pick__dots"><label title="Beżowy"><span class="sr-only">Beżowy</span><input class="sr-only" type="radio" name="pf-color" value="Beżowy" data-url="#bezowy" ><i style="--c:#EBE0D2"></i></label><label title="Czarny"><span class="sr-only">Czarny</span><input class="sr-only" type="radio" name="pf-color" value="Czarny" data-url="#czarny" ><i style="--c:#26262B"></i></label><label title="Szary"><span class="sr-only">Szary</span><input class="sr-only" type="radio" name="pf-color" value="Szary" data-url="#szary" ><i style="--c:#72757F"></i></label><label title="Różowy"><span class="sr-only">Różowy</span><input class="sr-only" type="radio" name="pf-color" value="Różowy" data-url="#rozowy" ><i style="--c:#CE8C97"></i></label><label title="Zielony"><span class="sr-only">Zielony</span><input class="sr-only" type="radio" name="pf-color" value="Zielony" data-url="#zielony" checked><i style="--c:#8E9B7C"></i></label></div>
+    </fieldset>
+    <div class="pick__buy"><strong>179 zł</strong><a class="pf-btn" href="#zielony">Zobacz zielony plecak</a></div>
+  </s-pf-pick>
+</section>
+<script type="module" src="./s-pf-pick.js"></script>
+
+<div class=x></div><div style="position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 16px;color:#14213D"><b style="font:400 26px Anton">PodFotel</b></div></body></html>
