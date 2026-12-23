@@ -1,0 +1,43 @@
+{
+ "duration": 15.08,
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Kore",
+ "segments": [
+  {
+   "start": 0.28,
+   "end": 1.56
+  },
+  {
+   "start": 2.09,
+   "end": 4.08
+  },
+  {
+   "start": 4.69,
+   "end": 5.22
+  },
+  {
+   "start": 5.51,
+   "end": 6.52
+  },
+  {
+   "start": 7.15,
+   "end": 7.64
+  },
+  {
+   "start": 7.98,
+   "end": 9.28
+  },
+  {
+   "start": 9.87,
+   "end": 11.4
+  },
+  {
+   "start": 11.8,
+   "end": 12.88
+  },
+  {
+   "start": 13.6,
+   "end": 14.78
+  }
+ ]
+}
