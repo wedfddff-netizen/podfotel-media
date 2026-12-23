@@ -81,8 +81,11 @@ class PfFilms extends HTMLElement {
       if (this.still.matches || this.hasAttribute('data-long')) return;
       this.toggleAttribute('data-long', true);
       this.measure();
-      // Fetch and decode the later pictures ahead of time, so no scene opens on an empty frame.
-      setTimeout(() => this.querySelectorAll('img[loading=lazy]').forEach((img) => { img.loading = 'eager'; img.decode?.().catch(() => {}); }), 500);
+      // Fetch and decode the later pictures ahead of time, three at once, so scrolling stays smooth and no scene opens on an empty frame.
+      setTimeout(async () => {
+        const all = [...this.querySelectorAll('img[loading=lazy]')];
+        while (all.length) await Promise.all(all.splice(0, 3).map((img) => { img.loading = 'eager'; return img.decode?.().catch(() => {}); }));
+      }, 1500);
       this.wake();
     };
     this.onScroll = () => { this.extend(); this.wake(); };
@@ -186,7 +189,7 @@ class PfFilms extends HTMLElement {
       if (t >= 1) return;
       const own = this.own[n];
       let [x0, y0] = own;
-      if (narrow) { x0 = 1292 + (x0 - 1292) * 0.8; y0 = y0 < 760 ? y0 - 250 : y0 - 40; }
+      if (narrow) { x0 = 1292 + (x0 - 1292) * 0.8; y0 = y0 < 760 ? y0 - 130 : y0 - 20; }
       const bx = x0 + (x0 - 1300) * come * 1.25;
       const by = y0 + (y0 - 900) * come * 1.25 + Math.sin(p * 26 + n * 1.9) * 12 * (1 - t);
       const cx = lerp(bx, tx, 0.62);

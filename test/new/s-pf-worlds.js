@@ -56,8 +56,11 @@ class PfWorlds extends HTMLElement {
       if (this.still.matches || this.hasAttribute('data-long')) return;
       this.toggleAttribute('data-long', true);
       this.measure();
-      // Fetch and decode the later pictures ahead of time, so no scene opens on an empty frame.
-      setTimeout(() => this.querySelectorAll('img[loading=lazy]').forEach((img) => { img.loading = 'eager'; img.decode?.().catch(() => {}); }), 500);
+      // Fetch and decode the later pictures ahead of time, three at once, so scrolling stays smooth and no scene opens on an empty frame.
+      setTimeout(async () => {
+        const all = [...this.querySelectorAll('img[loading=lazy]')];
+        while (all.length) await Promise.all(all.splice(0, 3).map((img) => { img.loading = 'eager'; return img.decode?.().catch(() => {}); }));
+      }, 300);
       this.wake();
     };
     this.onScroll = () => { this.extend(); this.wake(); };
