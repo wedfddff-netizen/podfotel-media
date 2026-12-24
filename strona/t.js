@@ -1,6 +1,6 @@
 const {chromium}=require(process.env.NP+'/playwright');const http=require('http'),fs=require('fs');
 http.createServer((q,r)=>{const f='/home/user/g'+q.url.split('?')[0];try{const b=fs.readFileSync(f);r.setHeader('content-type',f.endsWith('.js')?'text/javascript':'text/html');r.end(b)}catch(e){r.statusCode=404;r.end()}}).listen(8098);
-(async()=>{const b=await chromium.launch();for(const m of ['m','d']){const ph=m==='m';const c=await b.newContext({viewport:ph?{width:390,height:780}:{width:1440,height:900},isMobile:ph,hasTouch:ph});const p=await c.newPage();const er=[];p.on('pageerror',e=>er.push('PE '+e.message));p.on('response',r=>r.status()>=400&&er.push(r.status()+' '+r.url().slice(0,120)));
+(async()=>{const b=await chromium.launch();for(const m of ['m','d','k']){const ph=m==='m';const c=await b.newContext({viewport:ph?{width:390,height:780}:{width:1366,height:m==='k'?640:900},isMobile:ph,hasTouch:ph});const p=await c.newPage();const er=[];p.on('pageerror',e=>er.push('PE '+e.message));p.on('response',r=>r.status()>=400&&er.push(r.status()+' '+r.url().slice(0,120)));
 await p.goto('http://localhost:8098/index.html',{waitUntil:'load'});await p.waitForTimeout(3500);
 const shot=n=>p.screenshot({path:m+n+'.jpg',type:'jpeg',quality:62});
 await shot(0);
