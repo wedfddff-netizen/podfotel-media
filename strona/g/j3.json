@@ -1,0 +1,26 @@
+[
+ {
+  "name": "p_beige",
+  "mp": 1.7,
+  "refs": [
+   "https://sc04.alicdn.com/kf/H96d05f9524694f88bb76ed0f2f9af3eew.jpg#0,0,930,1090"
+  ],
+  "prompt": "High resolution studio packshot of exactly this cream with brown trim backpack. Do not change anything about the backpack: same three-quarter angle, same shape, seams, flap, zippers, straps, buckles, padded handle, same cream with brown trim colour. Only make it sharper: crisp fine nylon weave, crisp stitching, clean edges, soft even studio light with gentle shading. Seamless plain light grey background, subtle contact shadow. No text, no logo."
+ },
+ {
+  "name": "p_teal",
+  "mp": 1.7,
+  "refs": [
+   "https://sc04.alicdn.com/kf/H59942b1bfb804ed0aaf7b5e71f67bfacI.jpg#0,0,930,1090"
+  ],
+  "prompt": "High resolution studio packshot of exactly this peacock teal backpack. Do not change anything about the backpack: same three-quarter angle, same shape, seams, flap, zippers, straps, buckles, padded handle, same peacock teal colour. Only make it sharper: crisp fine nylon weave, crisp stitching, clean edges, soft even studio light with gentle shading. Seamless plain light grey background, subtle contact shadow. No text, no logo."
+ },
+ {
+  "name": "p_black",
+  "mp": 1.7,
+  "refs": [
+   "https://sc04.alicdn.com/kf/Hacb0c2d2e1ba4fbbb5a17c860458d490e.jpg#0,0,930,1090"
+  ],
+  "prompt": "High resolution studio packshot of exactly this black backpack. Do not change anything about the backpack: same three-quarter angle, same shape, seams, flap, zippers, straps, buckles, padded handle, same black colour. Only make it sharper: crisp fine nylon weave, crisp stitching, clean edges, soft even studio light with gentle shading. Seamless plain light grey background, subtle contact shadow. No text, no logo."
+ }
+]
