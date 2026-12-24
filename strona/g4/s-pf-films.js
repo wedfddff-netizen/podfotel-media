@@ -195,9 +195,10 @@ class PfFilms extends HTMLElement {
   lap(s, p) {
     const { k } = s;
     const t = soft(span(p, 0.08, 0.82));
-    const off = lerp(-165, 185, t) * k;
+    const tall = innerHeight > innerWidth;
+    const off = lerp(tall ? -70 : -165, 185, t) * k;
     put(s.l.lap, 'transform', `translate3d(${-0.432 * off}px,${0.902 * off}px,0)`);
-    this.camera(s, lerp(1.42, 1, soft(span(p, -0.35, 0.85))) + span(p, 1, 1.6) * 0.05);
+    this.camera(s, lerp(tall ? 1.2 : 1.42, 1, soft(span(p, -0.35, 0.85))) + span(p, 1, 1.6) * 0.05);
   }
 
   gate(s, p) {

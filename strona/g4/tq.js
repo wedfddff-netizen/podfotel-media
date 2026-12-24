@@ -1,0 +1,4 @@
+const {chromium}=require(process.env.NP+'/playwright');(async()=>{const m=process.argv[2],W={d:[1440,810],m:[390,800],t:[820,1100]}[m];const b=await chromium.launch();const p=await b.newPage({viewport:{width:W[0],height:W[1]},isMobile:m=='m'});const er=[];p.on('pageerror',e=>er.push(e.message));
+await p.goto('file://'+process.cwd()+'/index4.html');await p.waitForTimeout(1200);let n=0;
+for(const [s,o] of [['.prt',0],['.prt',.9],['.prt',1.8],['.pts',0],['.pts',.35],['.ask',-.1],['.lch',-.05]]){await p.evaluate(([s,o])=>{const e=document.querySelector(s);scrollTo({top:e.getBoundingClientRect().top+scrollY+o*innerHeight,behavior:'instant'})},[s,o]);await p.waitForTimeout(1100);await p.screenshot({path:`q${m}${n++}.jpg`,type:'jpeg',quality:80})}
+console.log(m,er.join('|'),await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth));await b.close()})()
