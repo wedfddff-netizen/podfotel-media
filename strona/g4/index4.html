@@ -213,8 +213,8 @@
   }
   @media (min-width:768px) and (max-aspect-ratio:11/10){
     .fm--pack .fm__say{top:6rem;bottom:auto;right:var(--spacing-margin);width:auto}
-    .fm--lap .fm__say,.fm--seat .fm__say{top:6rem;bottom:auto;right:var(--spacing-margin);width:auto}
-    .fm--lap .fm__say>div,.fm--seat .fm__say>div{align-self:start}
+    .fm--lap .fm__say{top:6rem;bottom:auto;right:var(--spacing-margin);width:auto}
+    .fm--lap .fm__say>div{align-self:start}
     .fm--pack .fm__list{right:var(--spacing-margin);top:13.25rem;bottom:auto;display:flex;flex-wrap:wrap;gap:0 1rem;font-size:1rem}
   }
   @media (max-width:767px){
@@ -273,6 +273,24 @@
 </section>
 <script type="module" src="s-pf-films.js"></script>
 
+<style>.fil{background:#14213D;color:#FFF3E4;view-timeline:--fil block;position:relative}
+  .fil__pin{min-height:100svh;display:grid;align-items:center;max-width:var(--spacing-page);margin-inline:auto;padding:6rem var(--spacing-margin)}
+  .fil p{margin:0;font-family:var(--font-heading);font-weight:400;font-size:clamp(2.375rem,6.3vw,6.75rem);line-height:1.3;text-wrap:balance;max-width:17em}
+  .fil i{display:inline-block;width:1.55em;height:.92em;margin:0 .1em;border-radius:.24em;overflow:hidden;vertical-align:-.08em}
+  .fil i img{display:block;width:100%;height:100%;object-fit:cover}
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .fil{height:240svh}
+    .fil__pin{position:sticky;top:0;height:100svh;min-height:0}
+    @keyframes fil-on{from{opacity:.16}to{opacity:1}}
+    @keyframes fil-pic{from{clip-path:inset(0 50% round .24em);transform:rotate(-9deg)}to{clip-path:inset(0 0 round .24em);transform:none}}
+    @keyframes fil-near{from{transform:scale(1.7)}to{transform:none}}
+    .fil b,.fil i{animation:fil-on linear both;animation-timeline:--fil;animation-range:contain calc(var(--i) * 4.6%) contain calc(var(--i) * 4.6% + 9%)}
+    .fil i{animation-name:fil-pic;animation-range:contain calc(var(--i) * 4.6% - 4%) contain calc(var(--i) * 4.6% + 14%)}
+    .fil i img{animation:fil-near linear both;animation-timeline:--fil;animation-range:contain calc(var(--i) * 4.6% - 4%) contain calc(var(--i) * 4.6% + 24%)}
+  }}
+  .fil b{font-weight:400}</style><section class="fil">
+  <div class="fil__pin"><p><b style="--i:0">Cały</b> <b style="--i:1">weekend</b> <i style="--i:2" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_zamek.jpg?v=1&width=500" width="2496" height="1664" alt="" loading="lazy" decoding="async"></i> <b style="--i:3">leci</b> <b style="--i:4">pod_fotelem.</b> <b style="--i:5">Nie</b> <b style="--i:6">czekasz</b> <b style="--i:7">przy_taśmie</b> <i style="--i:8" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_zamek.jpg?v=1&width=500" width="2496" height="1664" alt="" loading="lazy" decoding="async"></i> <b style="--i:9">i_nie</b> <b style="--i:10">szukasz</b> <b style="--i:11">miejsca</b> <b style="--i:12">w_schowku.</b> <b style="--i:13">Bierzesz</b> <b style="--i:14">plecak</b> <i style="--i:15" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_zamek.jpg?v=1&width=500" width="2496" height="1664" alt="" loading="lazy" decoding="async"></i> <b style="--i:16">i_wychodzisz.</b> </p></div>
+</section>
 <style>.prt{background:#FFF3E4;color:#14213D;padding:clamp(4rem,12svh,8rem) 0 clamp(4rem,12svh,8rem);overflow:clip}
   .prt__in{max-width:var(--spacing-page);margin-inline:auto;padding-inline:var(--spacing-margin)}
   .prt h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.75rem,8.6vw,8.25rem);line-height:1.18;margin:0;max-width:9em;text-wrap:balance}
@@ -356,6 +374,93 @@
     <fieldset class="pts__list" aria-labelledby="pts-t"><label><input type="radio" name="pts" id="pts1" checked><strong>Komora na buty</strong><span><span>Na samym dole, z osobnym zamkiem. Buty nie dotykają koszulek.</span></span></label><label><input type="radio" name="pts" id="pts2"><strong>Laptop</strong><span><span>Suwak przy plecach, a w środku guma, która trzyma laptop na miejscu.</span></span></label><label><input type="radio" name="pts" id="pts3"><strong>Paszport i bilet</strong><span><span>W przedniej kieszeni na zamek. Wyciągasz je bez otwierania całego plecaka.</span></span></label><label><input type="radio" name="pts" id="pts4"><strong>Bidon albo parasol</strong><span><span>Boczna kieszeń na gumce, zawsze pod ręką.</span></span></label><label><input type="radio" name="pts" id="pts5"><strong>Szelki na Twój wzrost</strong><span><span>Skracasz i wydłużasz je jednym pociągnięciem taśmy.</span></span></label></fieldset>
   </div>
 </section>
+<style>@property --szn{syntax:"<integer>";inherits:false;initial-value:0}
+  .siz{background:#F2B441;color:#14213D;view-timeline:--siz block;position:relative}
+  .siz__pin{overflow:clip}
+  .siz__in{max-width:var(--spacing-page);margin-inline:auto;padding:5rem var(--spacing-margin) 2.5rem;min-height:100svh;display:grid;align-content:center;justify-items:center;gap:1rem}
+  .siz h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.75rem,7.4vw,7.25rem);line-height:1.18;margin:0;text-wrap:balance;justify-self:start}
+  .siz p{margin:0;font-size:clamp(1.0625rem,1.4vw,1.25rem);line-height:1.5;max-width:26rem;text-wrap:pretty;justify-self:start}
+  .siz__box{position:relative;width:min(100%,62svh);aspect-ratio:1/.95;container-type:inline-size}
+  .siz__bag{position:absolute;left:13%;top:2%;width:82%;height:auto}
+  .siz__box svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#14213D;stroke-width:5;stroke-linecap:round}
+  .siz__n{position:absolute;translate:-50% -50%;background:#F2B441;padding:0 .18em;font-family:var(--font-heading);font-size:max(1.625rem,7.6cqw);line-height:1.3;white-space:nowrap;counter-reset:n var(--szn)}
+  .siz__n::before{content:counter(n)}
+  .siz__n--h{left:14%;top:48%;--szn:40}.siz__n--w{left:42%;top:91.5%;--szn:30}.siz__n--d{left:74.5%;top:90.5%;--szn:20}
+  @media (min-width:900px){
+    .siz__in{grid-template-columns:5fr 7fr;column-gap:4rem;grid-template-rows:1fr auto;align-content:stretch}
+    .siz h2{align-self:end}.siz p{align-self:start}
+    .siz__box{grid-column:2;grid-row:1/3;align-self:center;width:min(100%,82svh)}
+    .siz__in{grid-template-rows:1fr 1fr}
+  }
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .siz{height:260svh}
+    .siz__pin{position:sticky;top:0;height:100svh}
+    .siz__in{height:100%;min-height:0}
+    @keyframes siz-in{from{transform:translateY(18%) rotate(-7deg) scale(.86)}to{transform:none}}
+    @keyframes siz-line{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes siz-count{from{--szn:0}}
+    @keyframes siz-pop{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+    .siz__bag{animation:siz-in linear both;animation-timeline:--siz;animation-range:entry 40% contain 12%}
+    .siz path{stroke-dasharray:1;animation:siz-line linear both;animation-timeline:--siz}
+    .siz__n{animation:siz-count linear both,siz-pop linear both;animation-timeline:--siz,--siz}
+    .siz__h{animation-range:contain 8% contain 34%}.siz__n--h{animation-range:contain 8% contain 34%,contain 8% contain 14%}
+    .siz path.siz__h{animation-range:contain 8% contain 34%}
+    .siz path.siz__w{animation-range:contain 34% contain 58%}.siz__n--w{animation-range:contain 34% contain 58%,contain 34% contain 40%}
+    .siz path.siz__d{animation-range:contain 58% contain 80%}.siz__n--d{animation-range:contain 58% contain 80%,contain 58% contain 64%}
+  }}</style><section class="siz">
+  <div class="siz__pin"><div class="siz__in">
+    <h2>Każdy centymetr się liczy</h2>
+    <div class="siz__box" role="img" aria-label="Plecak ma 40 cm wysokości, 30 cm szerokości i 20 cm głębokości">
+      <svg viewBox="0 0 1000 950" aria-hidden="true"><path class="siz__h" pathLength="1" d="M120 765H160M140 765V170M120 170H160"/><path class="siz__w" pathLength="1" d="M228 822L222 862M225 842L622 894M625 874L619 914"/><path class="siz__d" pathLength="1" d="M660 868L676 906M668 887L822 822M814 803L830 841"/></svg>
+      <img class="siz__bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_czarny.webp?v=1&width=1200" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_czarny.webp?v=1&width=700 700w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_czarny.webp?v=1&width=1200 1200w" sizes="(min-width:900px) 45vw, 80vw" width="1600" height="1600" alt="" loading="lazy" decoding="async">
+      <span class="siz__n siz__n--h" aria-hidden="true"> cm</span><span class="siz__n siz__n--w" aria-hidden="true"> cm</span><span class="siz__n siz__n--d" aria-hidden="true"> cm</span>
+    </div>
+    <p>Wysokość, szerokość i głębokość plecaka. Porównaj je z limitem swojej linii.</p>
+  </div></div>
+</section>
+<style>.stk{position:relative;background:#FFF3E4;view-timeline:--stk block}
+  .stk__card{position:sticky;top:0;height:100svh;min-height:34rem;overflow:clip;background:var(--c);color:var(--t);transform-origin:50% 0}
+  .stk__word{position:absolute;inset:auto 0;top:clamp(3.5rem,9svh,6rem);text-align:center;font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:min(27vw,62svh);line-height:1.16;margin:0;color:var(--w);white-space:nowrap}
+  .stk__bag{position:absolute;left:50%;top:54%;height:min(82svh,60vw);width:auto;aspect-ratio:1/1;translate:-50% -50%}
+  .stk__pic{position:absolute;right:var(--spacing-margin);bottom:clamp(1.5rem,5svh,3.5rem);width:min(22vw,38svh);aspect-ratio:1/1;border-radius:1.25rem;overflow:hidden;background:#fff;box-shadow:0 1.5rem 3.5rem rgba(10,16,32,.28)}
+  .stk__pic img{display:block;width:100%;height:100%;object-fit:cover}
+  .stk__txt{position:absolute;left:var(--spacing-margin);bottom:clamp(1.5rem,5svh,3.5rem);width:min(19rem,24vw);margin:0;font-size:clamp(1.0625rem,1.4vw,1.25rem);line-height:1.5;font-weight:600;text-wrap:balance}
+  @media (max-width:767px),(max-aspect-ratio:1/1){
+    .stk__word{font-size:29vw;top:5.5rem}
+    .stk__bag{height:min(104vw,62svh);top:47%}
+    .stk__pic{width:min(38vw,26svh)}
+    .stk__txt{width:46vw}
+  }
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    @keyframes stk-back{to{transform:scale(.9);border-radius:2rem;filter:brightness(.72)}}
+    @keyframes stk-up{from{transform:translateY(22%) rotate(5deg) scale(.9)}to{transform:none}}
+    @keyframes stk-word{from{transform:translateX(9%)}to{transform:none}}
+    @keyframes stk-pic{from{clip-path:inset(100% 0 0 0 round 1.25rem)}to{clip-path:inset(0 0 0 0 round 1.25rem)}}
+    .stk__card:nth-child(1){animation:stk-back linear both;animation-timeline:--stk;animation-range:contain 0% contain 50%}
+    .stk__card:nth-child(2){animation:stk-back linear both;animation-timeline:--stk;animation-range:contain 50% contain 100%}
+    .stk__card{--a:entry 10%;--b:entry 95%}
+    .stk__bag,.stk__word,.stk__pic{animation:stk-up linear both;animation-timeline:--stk;animation-range:entry 15% entry 100%}
+    .stk__word{animation-name:stk-word}.stk__pic{animation-name:stk-pic;animation-range:entry 60% contain 6%}
+    .stk__card:nth-child(2) :is(.stk__bag,.stk__word){animation-range:contain 6% contain 50%}
+    .stk__card:nth-child(2) .stk__pic{animation-range:contain 30% contain 53%}
+    .stk__card:nth-child(3) :is(.stk__bag,.stk__word){animation-range:contain 56% contain 100%}
+    .stk__card:nth-child(3) .stk__pic{animation-range:contain 80% contain 100%}
+  }}</style><section class="stk"><article class="stk__card" style="--c:#B9442A;--w:#FFDDBF;--t:#FFF8EC">
+      <h2 class="stk__word">Morski</h2>
+      <img class="stk__bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_morski.webp?v=1&width=1400" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_morski.webp?v=1&width=800 800w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_morski.webp?v=1&width=1400 1400w" sizes="(min-width:768px) 50vw, 104vw" width="1600" height="1600" alt="" loading="lazy" decoding="async">
+      <div class="stk__pic"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_srodek_morski.jpg?v=1&width=700" width="1400" height="1400" alt="Otwarty morski plecak z ubraniami w środku" loading="lazy" decoding="async"></div>
+      <p class="stk__txt">Morski, z taśmami w tym samym kolorze.</p>
+    </article><article class="stk__card" style="--c:#F9C7C1;--w:#FFF3E4;--t:#14213D">
+      <h2 class="stk__word">Czarny</h2>
+      <img class="stk__bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_czarny.webp?v=1&width=1400" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_czarny.webp?v=1&width=800 800w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_czarny.webp?v=1&width=1400 1400w" sizes="(min-width:768px) 50vw, 104vw" width="1600" height="1600" alt="" loading="lazy" decoding="async">
+      <div class="stk__pic"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_srodek_czarny.jpg?v=1&width=700" width="1400" height="1400" alt="Otwarty czarny plecak z ubraniami w środku" loading="lazy" decoding="async"></div>
+      <p class="stk__txt">Czarny od klamer po suwaki.</p>
+    </article><article class="stk__card" style="--c:#1D4F86;--w:#FFDDBF;--t:#FFF8EC">
+      <h2 class="stk__word">Beżowy</h2>
+      <img class="stk__bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_bezowy.webp?v=1&width=1400" srcset="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_bezowy.webp?v=1&width=800 800w, https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_bezowy.webp?v=1&width=1400 1400w" sizes="(min-width:768px) 50vw, 104vw" width="1600" height="1600" alt="" loading="lazy" decoding="async">
+      <div class="stk__pic"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_srodek.jpg?v=1&width=700" width="1400" height="1400" alt="Otwarty beżowy plecak z ubraniami w środku" loading="lazy" decoding="async"></div>
+      <p class="stk__txt">Beżowy, z brązowymi taśmami i uchwytami.</p>
+    </article></section>
 <style>.ask{background:#FFF3E4;color:#14213D;padding:clamp(4rem,12svh,8rem) 0}
   .ask__in{max-width:var(--spacing-page);margin-inline:auto;padding-inline:var(--spacing-margin);display:grid;gap:clamp(1rem,3vw,2rem) clamp(2rem,6vw,6rem)}
   .ask h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.75rem,6.4vw,6rem);line-height:1.18;margin:0;text-wrap:balance}
