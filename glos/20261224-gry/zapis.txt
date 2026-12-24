@@ -1,0 +1,33 @@
+Oto wierna transkrypcja nagrań:
+
+**g1.wav**
+0:00,0 – 0:01,4 Tu jest plecak.
+0:02,0 – 0:03,1 Pilnuj go.
+0:04,0 – 0:05,1 Nadążasz?
+0:06,0 – 0:07,1 Gdzie jest?
+0:08,0 – 0:08,9 Tu pusto.
+0:09,0 – 0:09,9 A czy B?
+0:10,0 – 0:11,5 Napisz w komentarzu.
+0:12,0 – 0:13,2 Trafiłeś?
+0:14,0 – 0:17,8 Daj serce i wyślij nam słowo kot w wiadomości.
+0:18,0 – 0:20,2 Rabat czeka na premierę.
+
+**g2.wav**
+0:00,0 – 0:02,2 Znajdź ten plecak.
+0:03,0 – 0:04,3 Tu jest czterdzieści osiem bagaży.
+0:04,4 – 0:06,2 Masz pięć sekund.
+0:07,0 – 0:08,3 Który rząd?
+0:09,0 – 0:10,2 Napisz numer.
+0:11,0 – 0:12,3 Znalazłeś?
+0:13,0 – 0:16,8 Daj serce i wyślij nam słowo kod w wiadomości.
+0:17,0 – 0:19,4 Rabat czeka na premierę.
+
+**g3.wav**
+0:00,0 – 0:03,1 Policz kremowe plecaki.
+0:04,0 – 0:07,1 Szare się nie liczą.
+0:08,0 – 0:11,2 Uwaga, jeden się chowa!
+0:13,0 – 0:14,1 Ile było?
+0:14,2 – 0:16,1 Napisz liczbę.
+0:17,0 – 0:18,8 Pewny wyniku?
+0:20,0 – 0:23,8 Daj serce i wyślij nam słowo kod w wiadomości.
+0:24,0 – 0:26,7 Rabat czeka na premierę.
