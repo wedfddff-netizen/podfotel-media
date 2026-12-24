@@ -1,0 +1,34 @@
+[
+ {
+  "name": "t_kf",
+  "prompt": "Professional e-commerce studio packshot of this exact same backpack. Keep the backpack design completely unchanged: same shape and proportions, same seams, zippers, zipper pulls, straps, buckles, piping, handle and fabric colour. Remove the hanging paper tag, the wall hook, the wall, the desk and all room clutter. The backpack stands upright on its own, filled out, fabric smooth with only light natural folds. Seamless plain light grey background, soft even studio lighting, soft contact shadow, tack-sharp fabric texture, no text, no logo. Straight front view.",
+  "refs": [
+   "https://raw.githubusercontent.com/wedfddff-netizen/podfotel-media/76fd9368bd51d9b695696c013549a30d6328a427/strona/n/kf.jpg"
+  ],
+  "mp": 2.0
+ },
+ {
+  "name": "t_cf",
+  "prompt": "Professional e-commerce studio packshot of this exact same backpack. Keep the backpack design completely unchanged: same shape and proportions, same seams, zippers, zipper pulls, straps, buckles, piping, handle and fabric colour. Remove the hanging paper tag, the wall hook, the wall, the desk and all room clutter. The backpack stands upright on its own, filled out, fabric smooth with only light natural folds. Seamless plain light grey background, soft even studio lighting, soft contact shadow, tack-sharp fabric texture, no text, no logo. Straight front view. Matte black nylon with gentle highlights.",
+  "refs": [
+   "https://raw.githubusercontent.com/wedfddff-netizen/podfotel-media/76fd9368bd51d9b695696c013549a30d6328a427/strona/n/cf.jpg"
+  ],
+  "mp": 2.0
+ },
+ {
+  "name": "t_kbr",
+  "prompt": "Professional e-commerce studio packshot of this exact same backpack. Keep the backpack design completely unchanged: same shape and proportions, same seams, zippers, zipper pulls, straps, buckles, piping, handle and fabric colour. Remove the hanging paper tag, the wall hook, the wall, the desk and all room clutter. The backpack stands upright on its own, filled out, fabric smooth with only light natural folds. Seamless plain light grey background, soft even studio lighting, soft contact shadow, tack-sharp fabric texture, no text, no logo. Same three-quarter side view.",
+  "refs": [
+   "https://raw.githubusercontent.com/wedfddff-netizen/podfotel-media/76fd9368bd51d9b695696c013549a30d6328a427/strona/n/kbr.jpg"
+  ],
+  "mp": 2.0
+ },
+ {
+  "name": "t_kt",
+  "prompt": "Professional e-commerce studio packshot of this exact same backpack. Keep the backpack design completely unchanged: same shape and proportions, same seams, zippers, zipper pulls, straps, buckles, piping, handle and fabric colour. Remove the hanging paper tag, the wall hook, the wall, the desk and all room clutter. The backpack stands upright on its own, filled out, fabric smooth with only light natural folds. Seamless plain light grey background, soft even studio lighting, soft contact shadow, tack-sharp fabric texture, no text, no logo. Straight back view with the shoulder straps.",
+  "refs": [
+   "https://raw.githubusercontent.com/wedfddff-netizen/podfotel-media/76fd9368bd51d9b695696c013549a30d6328a427/strona/n/kt.jpg"
+  ],
+  "mp": 2.0
+ }
+]
