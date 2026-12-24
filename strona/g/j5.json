@@ -1,0 +1,32 @@
+[
+ {
+  "name": "dr_bezowy",
+  "mp": 1.2,
+  "seed": 7,
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfs_bezowy.jpg",
+   "https://sc04.alicdn.com/kf/H96d05f9524694f88bb76ed0f2f9af3eew.jpg#0,0,930,1090"
+  ],
+  "prompt": "Replace the backpack in image 1 with the cream with brown trim backpack from image 2. Keep the place, the light, the camera height and the blurred background of image 1. The new backpack stands in the same spot at the same size, in the three-quarter view of image 2, and matches image 2 exactly: wide flap across the upper front, vertical centre seam, side zipper, two side straps with black buckles, padded top handle, shoulder straps behind. Its light and reflections fit the place, natural contact shadow. Photorealistic lifestyle product photo, tack-sharp fabric. No text, no logo."
+ },
+ {
+  "name": "dr_czarny",
+  "mp": 1.2,
+  "seed": 7,
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfs_czarny.jpg",
+   "https://sc04.alicdn.com/kf/Hacb0c2d2e1ba4fbbb5a17c860458d490e.jpg#0,0,930,1090"
+  ],
+  "prompt": "Replace the backpack in image 1 with the black backpack from image 2. Keep the place, the light, the camera height and the blurred background of image 1. The new backpack stands in the same spot at the same size, in the three-quarter view of image 2, and matches image 2 exactly: wide flap across the upper front, vertical centre seam, side zipper, two side straps with black buckles, padded top handle, shoulder straps behind. Its light and reflections fit the place, natural contact shadow. Photorealistic lifestyle product photo, tack-sharp fabric. No text, no logo."
+ },
+ {
+  "name": "dr_morski",
+  "mp": 1.2,
+  "seed": 7,
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfs_zielony.jpg",
+   "https://sc04.alicdn.com/kf/H59942b1bfb804ed0aaf7b5e71f67bfacI.jpg#0,0,930,1090"
+  ],
+  "prompt": "Replace the backpack in image 1 with the peacock teal backpack from image 2. Keep the place, the light, the camera height and the blurred background of image 1. The new backpack stands in the same spot at the same size, in the three-quarter view of image 2, and matches image 2 exactly: wide flap across the upper front, vertical centre seam, side zipper, two side straps with black buckles, padded top handle, shoulder straps behind. Its light and reflections fit the place, natural contact shadow. Photorealistic lifestyle product photo, tack-sharp fabric. No text, no logo."
+ }
+]
