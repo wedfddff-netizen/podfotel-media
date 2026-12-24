@@ -88,6 +88,9 @@ class PfGame extends HTMLElement {
   }
 
   draw(size, shake = 0) {
+    // The outline lights up while a press would count.
+    const near = this.state === 'swing' && Math.abs(this.x) <= FITS;
+    if (near !== this.near) { this.near = near; this.toggleAttribute('data-near', near); }
     const deep = (1 - size) / (1 - DEEP);
     this.bag.style.transform = `translate3d(${(this.x * size + shake).toFixed(3)}%,0,0) scale(${size.toFixed(4)})`;
     const under = this.state === 'in' || this.state === 'won' ? clamp((1 - size - 0.012) / 0.038) : 0;
