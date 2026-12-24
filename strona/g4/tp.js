@@ -1,0 +1,5 @@
+const {chromium}=require(process.env.NP+'/playwright');(async()=>{const m=process.argv[2],W={d:[1440,810],m:[390,800],t:[820,1100]}[m];const b=await chromium.launch();const p=await b.newPage({viewport:{width:W[0],height:W[1]},hasTouch:m!='d',isMobile:m=='m'});const er=[];p.on('pageerror',e=>er.push(e.message));p.on('response',r=>{if(r.status()>399)er.push(r.url())});
+await p.goto('file://'+process.cwd()+'/index4.html');await p.waitForTimeout(1500);
+const y=await p.evaluate(()=>{const e=document.querySelector('.pts');return e.getBoundingClientRect().top+scrollY});
+for(let i=1;i<6;i++){await p.evaluate(y=>scrollTo({top:y,behavior:'instant'}),y+(m=='d'?230:m=='m'?100:120));if(i==1)await p.waitForTimeout(1500);await p.evaluate(i=>document.getElementById('pts'+i).click(),i);await p.waitForTimeout(1500);await p.screenshot({path:`p${m}${i}.jpg`,type:'jpeg',quality:80})}
+console.log(m,er.slice(0,5).join(' | '),await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth));await b.close()})()
