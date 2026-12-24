@@ -27,9 +27,10 @@
   s-pf-game[data-win] .gm__score{font-size:clamp(5rem,min(9.5cqw,16cqh),9.5rem);line-height:1.1;animation:gm-pop .5s var(--ease-out)}
   @keyframes gm-pop{from{transform:scale(.6);opacity:0}}
   .gm__score{transform-origin:0 100%}
-  .gm__cue{position:absolute;left:50%;top:calc(100svh - 4.75rem);translate:-50% 0}
+  .gm__cue{position:absolute;right:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));top:calc(100svh - 4.75rem)}
   @media (max-width:767px){
-    .gm__cue{top:auto;bottom:max(1rem,env(safe-area-inset-bottom))}
+    .gm__cue{right:auto;left:50%;translate:-50% 0;top:auto;bottom:max(1rem,env(safe-area-inset-bottom))}
+    s-pf-game[data-first] .gm__set{top:calc(57cqh - var(--sh)*.56)}
     s-pf-game[data-first] .gm__say{padding-bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 3.75rem)}
     .gm__set{--sw:205cqw;left:calc(50cqw - var(--sw)*.5);top:calc(61cqh - var(--sh)*.56)}
     s-pf-game{min-height:34rem;background:linear-gradient(#12151B 60%,#6A5747 60%)}
