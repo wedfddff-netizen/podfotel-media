@@ -1,0 +1,33 @@
+Oto transkrypcja nagrań:
+
+### w1.wav
+* **0,4 – 2,8** Walizka, torba czy plecak?
+* **3,4 – 5,1** Co wejdzie do ramki?
+* **5,8 – 6,6** Walizka?
+* **7,3 – 8,5** Nie ma szans.
+* **9,0 – 9,7** Torba?
+* **10,3 – 11,3** Utknęła.
+* **11,9 – 12,8** A plecak?
+* **13,3 – 14,1** Wszedł!
+* **14,9 – 17,0** A co ty zabierasz na pokład?
+
+---
+
+### w2.wav
+* **0,1 – 1,2** Gdzie mój plecak?
+* **1,4 – 3,2** Dwanaście sekund do bramki!
+* **3,3 – 4,1** Pod krzesłem?
+* **4,3 – 5,5** (westchnienie) Nie ma.
+* **5,9 – 7,5** Przepraszam, widział pan plecak?
+* **8,0 – 9,0** Nikt nie widział?
+* **9,7 – 11,7** Proszę pana, na plecach.
+* **12,3 – 13,2** Aha.
+* **13,6 – 14,8** (zaśmianie) Biegiem!
+* **16,0 – 16,9** Zdążył.
+* **17,3 – 19,8** A ty kiedy go zauważyłeś?
+
+---
+
+### w3.wav
+* **0,6 – 3,4** Zatrzymaj, gdy plecak wejdzie w ramkę.
+* **4,4 – 5,4** Trafisz?
