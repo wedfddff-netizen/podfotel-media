@@ -3,34 +3,34 @@
 .lch__logo{font-family:var(--font-heading);font-size:1.75rem;line-height:1.2;color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:2.75rem}
 .lch__top button{min-height:2.75rem;padding:0;border:0;background:none;color:inherit;font:700 1rem/1.2 inherit;font-family:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}</style>
 <style>s-pf-game{display:block;position:relative;height:100svh;min-height:36rem;overflow:hidden;container-type:size;background:#161a1f;color:#FFF8EC;-webkit-user-select:none;user-select:none;cursor:pointer}
-  .gm__set{--sw:max(121cqw,177.78cqh);--sh:calc(var(--sw)*.5625);position:absolute;width:var(--sw);height:var(--sh);left:clamp(100cqw - var(--sw),61cqw - var(--sw)*.525,0px);top:clamp(100cqh - var(--sh),50cqh - var(--sh)*.7,0px)}
+  .gm__set{--sw:max(121cqw,177.78cqh);--sh:calc(var(--sw)*.5625);position:absolute;isolation:isolate;width:var(--sw);height:var(--sh);left:clamp(100cqw - var(--sw),61cqw - var(--sw)*.525,0px);top:clamp(100cqh - var(--sh),50cqh - var(--sh)*.7,0px)}
   .gm__set img{position:absolute;max-width:none;display:block;pointer-events:none}
   .gm__bag{position:absolute;inset:0;transform-origin:52.5% 30.6%;will-change:transform}
   .gm__bag::before{content:"";position:absolute;left:33%;top:84%;width:34%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(8,6,6,.72),rgba(8,6,6,.36) 55%,transparent)}
-  .gm__shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(60deg,rgba(12,9,20,.86),rgba(12,9,20,.5) 30%,transparent 54%)}
-  .gm__say{position:absolute;left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));bottom:clamp(2rem,9cqh,5.5rem);width:min(25rem,29cqw)}
-  .gm__say h1,.gm__say h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.75rem,5cqw,5.25rem);line-height:1.16;margin:0;text-wrap:balance}
-  .gm__say p{margin:.5rem 0 0;font-size:clamp(1.0625rem,1.35cqw,1.25rem);line-height:1.5;text-wrap:pretty;min-height:4.5em}
+  .gm__shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,rgba(12,9,20,.9),rgba(12,9,20,.66) 24%,transparent 46%)}
+  .gm__say{position:absolute;left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));top:clamp(5rem,12cqh,7.5rem);width:min(25rem,27cqw)}
+  .gm__say h1,.gm__say h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.5rem,min(4.6cqw,8.4cqh),4.75rem);line-height:1.16;margin:0;text-wrap:balance}
+  .gm__say p{margin:.5rem 0 0;font-size:clamp(1.0625rem,1.35cqw,1.25rem);line-height:1.5;text-wrap:pretty}
   .gm__go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
   .gm__go button{border:0;font-family:inherit;cursor:pointer;touch-action:manipulation}
   .gm__go .gm__ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px rgba(255,248,236,.6)}
   .gm__go .gm__ghost:hover{background:rgba(255,248,236,.12)}
   s-pf-game:not([data-win]) .gm__send{display:none}
-  s-pf-game[data-win] .gm__score{font-size:clamp(5.5rem,11cqw,11rem);line-height:1.1;animation:gm-pop .5s var(--ease-out)}
+  s-pf-game[data-win] .gm__score{font-size:clamp(5rem,min(9.5cqw,16cqh),9.5rem);line-height:1.1;animation:gm-pop .5s var(--ease-out)}
   @keyframes gm-pop{from{transform:scale(.6);opacity:0}}
   .gm__score{transform-origin:0 100%}
   @media (max-width:767px){
-    .gm__set{--sw:205cqw;left:calc(50cqw - var(--sw)*.5);top:calc(57cqh - var(--sh)*.58)}
+    .gm__set{--sw:205cqw;left:calc(50cqw - var(--sw)*.5);top:calc(61cqh - var(--sh)*.56)}
     s-pf-game{background:linear-gradient(#12151B 60%,#6A5747 60%)}
     .gm__set::before,.gm__set::after{content:"";position:absolute;z-index:1;left:0;right:0;height:16%}
-    .gm__set::before{top:-1px;background:linear-gradient(#12151B,transparent)}
+    .gm__set::before{top:-1px;height:30%;background:linear-gradient(#12151B,transparent)}
     .gm__set::after{bottom:-1px;background:linear-gradient(transparent,#6A5747)}
     .gm__shade{background:linear-gradient(transparent 74%,rgba(28,20,14,.72))}
-    .gm__say{inset:0;width:auto;padding:5.5rem var(--spacing-margin) max(1.25rem,env(safe-area-inset-bottom));display:flex;flex-direction:column}
+    .gm__say{inset:0;width:auto;text-shadow:0 1px 14px rgba(12,14,20,.55);padding:5.5rem var(--spacing-margin) max(1.25rem,env(safe-area-inset-bottom));display:flex;flex-direction:column}
     .gm__say h1,.gm__say h2{font-size:clamp(2.5rem,13cqw,4rem)}
-    s-pf-game[data-win] .gm__score{font-size:min(30cqw,20cqh)}
+    s-pf-game[data-win] .gm__score{font-size:min(25cqw,16cqh)}
     .gm__say p{font-size:1.125rem;min-height:0}
-    .gm__go{margin-top:auto;flex-wrap:nowrap;gap:.625rem}
+    .gm__go{margin-top:auto;text-shadow:none;flex-wrap:nowrap;gap:.625rem}
     .gm__go>*{flex:1;padding-inline:1rem;white-space:nowrap}
   }
   @media (prefers-reduced-motion:reduce){s-pf-game[data-win] .gm__score{animation:none}}</style><section class="" >
@@ -50,9 +50,9 @@
   .lch__in{max-width:var(--spacing-page);margin-inline:auto;padding-inline:var(--spacing-margin)}
   .lch h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.75rem,8.6vw,8.25rem);line-height:1.18;margin:0;text-wrap:balance}
   .lch__row{display:flex;justify-content:center;margin:clamp(1rem,4svh,3rem) auto 0;max-width:86rem;padding-inline:4vw}
-  .lch__row img{flex:0 1 auto;width:27%;height:auto;margin-inline:-3.6%;object-fit:contain}
-  .lch__row img:nth-child(3){position:relative;z-index:3;width:33%}
-  .lch__row img:nth-child(2),.lch__row img:nth-child(4){position:relative;z-index:2;width:30%}
+  .lch__row img{flex:0 1 auto;width:30%;height:auto;margin-inline:-6%;object-fit:contain}
+  .lch__row img:nth-child(3){position:relative;z-index:3;width:38%}
+  .lch__row img:nth-child(2),.lch__row img:nth-child(4){position:relative;z-index:2;width:34%}
   .lch__row{align-items:flex-end}
   .lch__out{display:grid;gap:1.5rem 4rem;margin-top:clamp(1.5rem,4svh,3rem)}
   .lch__out p{margin:0;font-size:clamp(1.125rem,1.5vw,1.375rem);line-height:1.5;max-width:34rem;text-wrap:pretty}
@@ -64,7 +64,7 @@
   @media (hover:hover) and (pointer:fine){.lch__go a:hover{background:#24365C}}
   @media (min-width:768px){.lch__out{grid-template-columns:1fr auto;align-items:end}}
   @media (max-width:767px){
-    .lch__row{padding:0;margin-inline:-14vw}
+    .lch__row{padding:0;margin-inline:-9vw}
     .lch__go a{flex:1 1 9rem;padding-inline:1rem}
   }</style><section class="lch">
   <div class="lch__in"><h2>Premiera wkrótce</h2></div>
