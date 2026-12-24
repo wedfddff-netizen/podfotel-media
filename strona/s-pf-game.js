@@ -33,8 +33,9 @@ class PfGame extends HTMLElement {
       this.held = null;
       this.press(held, !!e.target.closest('.gm__push'));
     });
-    // As the first screen the game stays put while the next scene slides over it, so it rests as soon as the page moves on.
-    this.away = () => this.hasAttribute('data-first') && scrollY > innerHeight * 0.3;
+    // On the launch page the game stays put while the next scene slides over it, so it rests as soon as the page moves on.
+    this.stage = this.closest('.lch__stage');
+    this.away = () => !!this.stage && this.stage.getBoundingClientRect().top < innerHeight * -0.3;
     this.back = () => { if (this.seen && !this.away()) this.wake(); };
     addEventListener('scroll', this.back, { passive: true });
     this.watch = new IntersectionObserver(([e]) => {
