@@ -1,0 +1,12 @@
+[
+ {
+  "name": "sc_lay2",
+  "mp": 1.1,
+  "steps": 14,
+  "refs": [
+   "https://sc04.alicdn.com/kf/H96d05f9524694f88bb76ed0f2f9af3eew.jpg#450,380,1150,1200",
+   "https://sc04.alicdn.com/kf/H96d05f9524694f88bb76ed0f2f9af3eew.jpg#0,0,930,1090"
+  ],
+  "prompt": "The cream backpack from image 1 lies in exactly the same position and camera angle, with its short end and cream handle toward the camera, but now it is fully closed: the lid is folded down flat and zipped shut all around with the brown zipper, so we see the closed front panel of the backpack on top. That front panel looks exactly like the front of the same backpack in image 2: smooth cream nylon, wide flap edge across it, one straight centre seam with a small bar tack, one brown leather zipper pull, no diagonal zipper, no other pockets. The brown side straps with black buckles are fastened over the side. No clothes visible. Plain flat mid grey background, soft light from the upper left, photorealistic, tack-sharp fabric, no text, no logo."
+ }
+]
