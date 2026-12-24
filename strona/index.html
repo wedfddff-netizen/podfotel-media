@@ -1,8 +1,9 @@
 <!doctype html><html lang=pl><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400..800&display=swap"><style>:root{--ease-out:cubic-bezier(.23,1,.32,1);--night:#14213D;--cream:#FFF8EC;--sun:#F9C7C1;--spacing-margin:1rem;--spacing-page:80rem;--font-heading:Anton,sans-serif}*{box-sizing:border-box}body{margin:0;font-family:Manrope,sans-serif;background:#14213D;color:#14213D;line-height:1.5}h1,h2,p{margin:0}.block{display:block}img{display:block}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pf-btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:0 2.125rem;border-radius:999px;background:var(--sun);color:var(--night);font-weight:800;text-decoration:none}@media(min-width:768px){:root{--spacing-margin:2.5rem}}.pf-btn{font-size:1.0625rem}</style><body><header class="lch__top"><a href="/" class="lch__logo">PodFotel</a><button type="button">Mam hasło</button></header>
 <style>.lch__top{position:absolute;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;max-width:var(--spacing-page);margin-inline:auto;padding:.75rem var(--spacing-margin);color:#FFF8EC}
 .lch__logo{font-family:var(--font-heading);font-size:1.75rem;line-height:1.2;color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:2.75rem}
-.lch__top button{min-height:2.75rem;padding:0;border:0;background:none;color:inherit;font:700 1rem/1.2 inherit;font-family:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}</style>
-<style>s-pf-game{display:block;position:relative;height:100svh;min-height:44rem;overflow:hidden;container-type:size;background:#161a1f;color:#FFF8EC;-webkit-user-select:none;user-select:none;cursor:pointer}
+.lch__top button{min-height:2.75rem;padding:0;border:0;background:none;color:inherit;font:700 1rem/1.2 inherit;font-family:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.lch__stage{background:#3B3029}.lch__stage>*{position:sticky;top:0}.lch__stage:has(~ * s-pf-films[data-long]){height:200lvh}</style>
+<div class="lch__stage"><style>s-pf-game{display:block;position:relative;height:100svh;min-height:44rem;overflow:hidden;container-type:size;background:#161a1f;color:#FFF8EC;-webkit-user-select:none;user-select:none;cursor:pointer}
   .gm__set{--sw:max(110cqw,177.78cqh);--sh:calc(var(--sw)*.5625);position:absolute;isolation:isolate;width:var(--sw);height:var(--sh);left:clamp(100cqw - var(--sw),61cqw - var(--sw)*.525,0px);top:clamp(100cqh - var(--sh),50cqh - var(--sh)*.7,0px)}
   .gm__set img{position:absolute;max-width:none;display:block;pointer-events:none}
   .gm__bag{position:absolute;inset:0;transform-origin:52.5% 30.6%;will-change:transform}
@@ -19,7 +20,10 @@
   s-pf-game[data-win] .gm__score{font-size:clamp(5rem,min(9.5cqw,16cqh),9.5rem);line-height:1.1;animation:gm-pop .5s var(--ease-out)}
   @keyframes gm-pop{from{transform:scale(.6);opacity:0}}
   .gm__score{transform-origin:0 100%}
+  .gm__cue{position:absolute;left:50%;top:calc(100svh - 4.75rem);translate:-50% 0}
   @media (max-width:767px){
+    .gm__cue{top:auto;bottom:max(1rem,env(safe-area-inset-bottom))}
+    s-pf-game[data-first] .gm__say{padding-bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 3.75rem)}
     .gm__set{--sw:205cqw;left:calc(50cqw - var(--sw)*.5);top:calc(61cqh - var(--sh)*.56)}
     s-pf-game{min-height:34rem;background:linear-gradient(#12151B 60%,#6A5747 60%)}
     .gm__set::before,.gm__set::after{content:"";position:absolute;z-index:1;left:0;right:0;height:16%}
@@ -34,17 +38,117 @@
     .gm__go>*{flex:1;padding-inline:1rem;white-space:nowrap}
   }
   @media (prefers-reduced-motion:reduce){s-pf-game[data-win] .gm__score{animation:none}}</style><section class="" >
-  <s-pf-game data-early="Za wcześnie. Wynik: %" data-late="Za późno. Wynik: %" data-hit="Siedzi! Zrób screena i wyślij go nam na Instagramie, a na premierę dostaniesz kod rabatowy." data-row="Trafienia z rzędu: %." data-go="Wsuń plecak" data-again="Gram dalej">
+  <s-pf-game data-first data-early="Za wcześnie. Wynik: %" data-late="Za późno. Wynik: %" data-hit="Siedzi! Zrób screena i wyślij go nam na Instagramie, a na premierę dostaniesz kod rabatowy." data-row="Trafienia z rzędu: %." data-go="Wsuń plecak" data-again="Gram dalej">
     <div class="gm__set" role="img" aria-label="Plecak pod fotelem"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_sets.jpg?v=1&width=1400&crop=region&crop_left=2488&crop_top=0&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><div class="gm__bag"><img data-l="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=989&crop=region&crop_left=0&crop_top=1068&crop_width=989&crop_height=720" width="989" height="720" alt="" loading="lazy" decoding="async" style="left:31.949%;top:49.15%;width:36.36%;height:47.059%;"><img data-l="dusk" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_cien.webp?v=1&width=495&crop=region&crop_left=0&crop_top=0&crop_width=495&crop_height=360" width="495" height="360" alt="" loading="lazy" decoding="async" style="left:31.949%;top:49.15%;width:36.36%;height:47.059%;opacity:0"></div><img data-l="curtain" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=737&crop=region&crop_left=1597&crop_top=1794&crop_width=737&crop_height=322" width="737" height="322" alt="" loading="lazy" decoding="async" style="left:38.7%;top:38.105%;width:27.4%;height:21.046%;opacity:0"><img data-l="legs" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=1348&crop=region&crop_left=0&crop_top=0&crop_width=1348&crop_height=1062" width="1348" height="1062" alt="" loading="lazy" decoding="async" style="left:24.412%;top:9.412%;width:49.559%;height:69.412%;opacity:0"></div>
     <div class="gm__shade"></div>
     <div class="gm__say">
       <h1 class="gm__score">Wsuń go pod fotel</h1>
       <p aria-live="polite">Kliknij, kiedy plecak będzie na środku.</p>
       <div class="gm__go"><button type="button" class="pf-btn gm__push">Wsuń plecak</button><a class="pf-btn gm__ghost gm__send" href="https://ig.me/m/podfotel" target="_blank" rel="noopener">Wyślij screena</a></div>
-    </div>
-  </s-pf-game>
+    </div><style>.pf-cue{display:inline-flex;align-items:center;justify-content:center;gap:.625rem;min-height:3rem;padding:0 1.25rem 0 1.5rem;border-radius:999px;background:#14213D;color:#FFF8EC;font-weight:700;font-size:1.0625rem;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background-color .2s ease,transform .16s var(--ease-out)}
+  .pf-cue:active{transform:scale(.97)}
+  .pf-cue:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  @media (hover:hover) and (pointer:fine){.pf-cue:hover{background:#24365C}}
+  @media (prefers-reduced-motion:no-preference){@keyframes pf-cue{0%,55%,100%{transform:none}70%{transform:translateY(5px)}85%{transform:translateY(-1px)}}.pf-cue svg{animation:pf-cue 2s ease-in-out infinite}}</style><a class="pf-cue gm__cue" href="#premiera" data-cue="1.04">Przewiń i poznaj plecak<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v13M4.5 10.5 10 16l5.5-5.5"/></svg></a>
+<script type="module" src="s-pf-cue.js"></script>
+</s-pf-game>
 </section>
 <script type="module" src="s-pf-game.js"></script>
+
+</div><style>s-pf-films{display:block;position:relative}
+  .fm{position:relative;height:100vh;height:100lvh;min-height:34rem;--low:0px;--lean:calc(max(100vh,34rem)*.5)}
+  s-pf-films[data-long] .fm{height:calc(var(--len)*1vh);margin-top:-100vh}
+  @supports (height:100lvh){.fm{--low:calc(100lvh - 100svh);--lean:calc(max(100lvh,34rem)*.5)}s-pf-films[data-long] .fm{height:calc(var(--len)*1lvh);margin-top:-100lvh}}
+  .fm__pin{position:sticky;top:0;height:100vh;height:100lvh;min-height:34rem;overflow:hidden;will-change:transform}
+  .fm__cut{position:absolute;inset:0 calc(var(--lean)*-1) 0 0;overflow:hidden;background:var(--bg);transform-origin:0 0;will-change:transform}
+  .fm__in{position:absolute;inset:0 var(--lean) 0 0;container-type:size;transform-origin:0 0;will-change:transform}
+  .fm__set{--sw:max(100cqw,177.78cqh);--sh:calc(var(--sw)*.5625);position:absolute;width:var(--sw);height:var(--sh);left:clamp(100cqw - var(--sw),50cqw - var(--sw)*var(--fx),0px);top:clamp(100cqh - var(--sh),50cqh - var(--sh)*var(--fy),0px);transform-origin:calc(var(--fx)*100%) calc(var(--fy)*100%);will-change:transform}
+  .fm__set img{position:absolute;max-width:none;display:block}
+  .fm__set [data-hide]{visibility:hidden}
+  .fm__shade{position:absolute;inset:0;background:var(--shade,none)}
+  .fm__edge{position:absolute;left:0;top:-10%;width:6px;height:120%;background:#fff;opacity:0;transform-origin:50% 50%}
+  .fm__say{position:absolute;left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));bottom:calc(clamp(2rem,7cqh,4.5rem) + var(--low));width:min(27rem,30cqw);display:grid;color:var(--ink,#FFF8EC)}
+  .fm__say>div{grid-area:1/1;align-self:end}
+  .fm__say h2{font-family:var(--font-heading);font-weight:400;text-transform:uppercase;font-size:clamp(2.75rem,5.4cqw,5.5rem);line-height:1.2;margin:0;text-wrap:balance}
+  .fm__say p{margin:.5rem 0 0;font-size:clamp(1.0625rem,1.35cqw,1.25rem);line-height:1.5;text-wrap:pretty;max-width:25rem}
+  s-pf-films[data-long] .fm__say>div{visibility:hidden}
+  s-pf-films[data-long] .fm__say>div[data-on]{visibility:visible}
+  .fm__say>div+div{visibility:hidden}
+  .fm__list{position:absolute;left:max(var(--spacing-margin),50cqw - var(--spacing-page)/2 + var(--spacing-margin));bottom:calc(clamp(1.5rem,5cqh,3.25rem) + var(--low));margin:0;padding:0;list-style:none;color:#14213D;font-weight:700;font-size:clamp(1rem,1.2cqw,1.25rem);line-height:1.6}
+  .fm__list li{opacity:.62;transition:opacity .25s ease,transform .5s var(--ease-out);transform-origin:0 50%}
+  .fm__list li[data-on]{opacity:1}
+  .fm--pack{--fx:.475;--fy:.56;--bg:#E6A183;--ink:#14213D}
+  .fm--lap{--fx:.55;--fy:.55;--bg:#2A6C8D}
+  .fm--gate{--fx:.655;--fy:.5;--bg:#4A382D;--shade:linear-gradient(78deg,rgba(38,26,18,.78),rgba(38,26,18,.4) 32%,transparent 54%)}
+  .fm--seat{--fx:.5;--fy:.7;--bg:#161a1f;--shade:linear-gradient(60deg,rgba(12,9,20,.78),rgba(12,9,20,.3) 30%,transparent 50%)}
+  .fm__lap{position:absolute;left:50%;top:0;width:26.5%;height:55.6%;clip-path:polygon(0 0,100% 0,100% 100%,41.13% 91.55%,39.25% 91%,31.32% 88.67%,24.9% 85.25%,18.87% 82.55%,11.32% 82.55%,0 73.74%)}
+  .fm__bag{position:absolute;inset:0;transform-origin:52.5% 30.6%;will-change:transform}
+  .fm__bag::before{content:"";position:absolute;left:29%;top:80%;width:42%;height:16%;border-radius:50%;background:radial-gradient(closest-side,rgba(8,6,6,.78),rgba(8,6,6,.4) 55%,transparent)}
+  .fm__hand{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+  .fm__set [data-l]{will-change:transform,opacity}
+  @media (min-width:768px){
+    .fm--pack .fm__set{--sw:max(118cqw,177.78cqh);left:clamp(100cqw - var(--sw),57cqw - var(--sw)*var(--fx),0px)}
+    .fm--seat .fm__set{--sw:max(121cqw,177.78cqh);left:clamp(100cqw - var(--sw),61cqw - var(--sw)*var(--fx),0px)}
+    .fm--lap .fm__say,.fm--seat .fm__say{width:22.5cqw}
+    .fm--lap .fm__say h2{font-size:clamp(2.5rem,4.6cqw,4.75rem)}
+    .fm--pack .fm__say{width:24cqw;bottom:calc(clamp(1.5rem,5cqh,3.25rem) + clamp(13rem,16.6cqw,17rem) + var(--low))}
+    .fm--pack .fm__say h2{font-size:clamp(2.5rem,4.7cqw,5rem)}
+  }
+  @media (max-width:767px){
+    .fm--pack .fm__set{--sw:205cqw;top:calc(53cqh - var(--sh)/2)}.fm--pack{--up:#E6A183;--dn:#FDB898;--bg:linear-gradient(var(--up) 60%,var(--dn) 60%)}
+    .fm__set::before,.fm__set::after{content:"";position:absolute;z-index:1;left:-1px;right:-1px;height:14%}
+    .fm__set::before{top:-1px;background:linear-gradient(var(--up),transparent)}
+    .fm__set::after{bottom:-1px;background:linear-gradient(transparent,var(--dn))}
+    .fm--pack .fm__set>img:first-of-type{z-index:-2}.fm--pack .fm__set::before{z-index:-1}
+    .fm--gate .fm__set::before,.fm--gate .fm__set::after{content:none}
+    .fm--lap .fm__set{--sw:285cqw;top:calc(60cqh - var(--sh)/2)}.fm--lap{--up:#2A6C8D;--dn:#35769A;--bg:linear-gradient(var(--up) 60%,var(--dn) 60%)}
+    .fm--seat .fm__set{--sw:248cqw;top:calc(66cqh - var(--sh)/2)}.fm--seat{--up:#12151B;--dn:#6A5747;--bg:linear-gradient(var(--up) 60%,var(--dn) 60%);--shade:none}
+    .fm--gate{--shade:linear-gradient(transparent 48%,rgba(38,26,18,.88) 80%)}
+    .fm__say{left:var(--spacing-margin);right:var(--spacing-margin);width:auto;bottom:auto;top:6rem}
+    .fm__say>div{align-self:start}
+    .fm--gate .fm__say{top:auto;bottom:calc(2.75rem + var(--low))}
+    .fm__say h2{font-size:clamp(2.5rem,13cqw,4rem)}
+    .fm__say p{font-size:1.0625rem}
+    .fm__list{left:var(--spacing-margin);right:var(--spacing-margin);bottom:calc(2.5rem + var(--low));text-align:start;display:flex;flex-wrap:wrap;gap:0 .875rem;font-size:1.0625rem}
+  }</style><section class="" >
+  <s-pf-films>
+    <div class="fm fm--pack" data-scene="pack" style="--len:560">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="a"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_pack2.jpg?v=1&width=1400&crop=region&crop_left=0&crop_top=0&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><img data-l="in_laptop" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=306&crop=region&crop_left=0&crop_top=2262&crop_width=306&crop_height=156" width="306" height="156" alt="" loading="lazy" decoding="async" style="left:45.037%;top:36.928%;width:11.25%;height:10.196%;"><img data-l="in_sweter" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=446&crop=region&crop_left=312&crop_top=2262&crop_width=446&crop_height=152" width="446" height="152" alt="" loading="lazy" decoding="async" style="left:40.257%;top:69.477%;width:16.397%;height:9.935%;"><img data-l="in_koszulki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=465&crop=region&crop_left=2365&crop_top=1963&crop_width=465&crop_height=157" width="465" height="157" alt="" loading="lazy" decoding="async" style="left:39.669%;top:63.333%;width:17.096%;height:10.261%;"><img data-l="in_buty" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=375&crop=region&crop_left=1984&crop_top=1963&crop_width=375&crop_height=179" width="375" height="179" alt="" loading="lazy" decoding="async" style="left:40.772%;top:55.359%;width:13.787%;height:11.699%;"><img data-l="in_kosmetyczka" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=244&crop=region&crop_left=1246&crop_top=1963&crop_width=244&crop_height=255" width="244" height="255" alt="" loading="lazy" decoding="async" style="left:40.699%;top:40.065%;width:8.971%;height:16.667%;"><img data-l="in_sluchawki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=204&crop=region&crop_left=813&crop_top=1963&crop_width=204&crop_height=261" width="204" height="261" alt="" loading="lazy" decoding="async" style="left:48.787%;top:42.157%;width:7.5%;height:17.059%;"><img data-l="in_termos" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=79&crop=region&crop_left=971&crop_top=1137&crop_width=79&crop_height=327" width="79" height="327" alt="" loading="lazy" decoding="async" style="left:53.934%;top:44.902%;width:2.904%;height:21.373%;"><img data-l="pk_laptop" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=493&crop=region&crop_left=1297&crop_top=1137&crop_width=493&crop_height=321" width="493" height="321" alt="" loading="lazy" decoding="async" style="left:17.206%;top:50.261%;width:18.125%;height:20.98%;"><img data-l="pk_sweter" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=459&crop=region&crop_left=506&crop_top=1137&crop_width=459&crop_height=359" width="459" height="359" alt="" loading="lazy" decoding="async" style="left:18.382%;top:20.654%;width:16.875%;height:23.464%;"><img data-l="pk_koszulki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=405&crop=region&crop_left=0&crop_top=1963&crop_width=405&crop_height=293" width="405" height="293" alt="" loading="lazy" decoding="async" style="left:33.787%;top:9.608%;width:14.89%;height:19.15%;"><img data-l="pk_buty" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=396&crop=region&crop_left=411&crop_top=1963&crop_width=396&crop_height=286" width="396" height="286" alt="" loading="lazy" decoding="async" style="left:51.985%;top:7.843%;width:14.559%;height:18.693%;"><img data-l="pk_okulary" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=202&crop=region&crop_left=764&crop_top=2262&crop_width=202&crop_height=117" width="202" height="117" alt="" loading="lazy" decoding="async" style="left:62.647%;top:27.712%;width:7.426%;height:7.647%;"><img data-l="pk_kosmetyczka" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=270&crop=region&crop_left=1496&crop_top=1963&crop_width=270&crop_height=244" width="270" height="244" alt="" loading="lazy" decoding="async" style="left:66.029%;top:58.17%;width:9.926%;height:15.948%;"><img data-l="pk_paszport" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=206&crop=region&crop_left=1772&crop_top=1963&crop_width=206&crop_height=230" width="206" height="230" alt="" loading="lazy" decoding="async" style="left:75.404%;top:46.471%;width:7.574%;height:15.033%;"><img data-l="pk_sluchawki" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=217&crop=region&crop_left=1023&crop_top=1963&crop_width=217&crop_height=258" width="217" height="258" alt="" loading="lazy" decoding="async" style="left:66.985%;top:36.797%;width:7.978%;height:16.863%;"><img data-l="pk_termos" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=235&crop=region&crop_left=1056&crop_top=1137&crop_width=235&crop_height=325" width="235" height="325" alt="" loading="lazy" decoding="async" style="left:72.5%;top:18.17%;width:8.64%;height:21.242%;"><img data-l="open" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_zamyk.jpg?v=1&width=1286&crop=region&crop_left=0&crop_top=0&crop_width=1286&crop_height=1031" width="1286" height="1031" alt="" loading="lazy" decoding="async" style="left:20.766%;top:24.516%;width:51.855%;height:73.907%;visibility:hidden"><img data-l="flapIn" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=880&crop=region&crop_left=1796&crop_top=1137&crop_width=880&crop_height=300" width="880" height="300" alt="" loading="lazy" decoding="async" style="left:23.934%;top:74.379%;width:32.353%;height:19.608%;visibility:hidden;transform-origin:0 0"><img data-l="flapEdge" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_klapa.webp?v=1&width=500&crop=region&crop_left=0&crop_top=0&crop_width=500&crop_height=820" width="500" height="820" alt="" loading="lazy" decoding="async" style="left:38.346%;top:33.072%;width:18.382%;height:53.595%;visibility:hidden;transform-origin:0 0"><img data-l="flapOut" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_a.webp?v=1&width=500&crop=region&crop_left=0&crop_top=1137&crop_width=500&crop_height=820" width="500" height="820" alt="" loading="lazy" decoding="async" style="left:38.346%;top:33.072%;width:18.382%;height:53.595%;visibility:hidden;transform-origin:0 0"><img data-l="shut" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_zamyk.jpg?v=1&width=1286&crop=region&crop_left=1286&crop_top=0&crop_width=1286&crop_height=1031" width="1286" height="1031" alt="" loading="lazy" decoding="async" style="left:20.766%;top:24.516%;width:51.855%;height:73.907%;visibility:hidden"></div>
+        <ul class="fm__list"><li>Laptop</li><li>Sweter</li><li>Dwie koszulki</li><li>Buty</li><li>Kosmetyczka</li><li>Słuchawki i paszport</li><li>Bidon</li></ul>
+        <div class="fm__say"><div data-from="-9" data-to=".72"><h2>Tyle tu wchodzi</h2><p>Przewijaj, a sam się spakuje.</p></div><div data-from=".76" data-to="9"><h2>I zamykasz</h2><p>Zamek idzie dookoła, jak w walizce.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="fm fm--lap" data-scene="lap" style="--len:330">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="a"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_lap4.jpg?v=1&width=1400&crop=region&crop_left=0&crop_top=0&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><div class="fm__lap"><img data-l="lap" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=367&crop=region&crop_left=1658&crop_top=1068&crop_width=367&crop_height=517" width="367" height="517" alt="" loading="lazy" decoding="async" style="left:8.464%;top:46.903%;width:50.917%;height:60.775%;"></div>
+        </div>
+        <div class="fm__shade"></div>
+        <div class="fm__say"><div data-from="-9" data-to="9"><h2>Laptop ma swoją kieszeń</h2><p>Przy plecach, z osobnym zamkiem. Do kontroli wyjmujesz go bez ruszania ubrań.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="fm fm--gate" data-scene="gate" style="--len:330">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="a"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_sets.jpg?v=1&width=1400&crop=region&crop_left=2488&crop_top=1403&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><img data-l="tbag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=494&crop=region&crop_left=1158&crop_top=1068&crop_width=494&crop_height=688" width="494" height="688" alt="" loading="lazy" decoding="async" style="left:56.912%;top:17.451%;width:18.162%;height:44.967%;"><img data-l="tgrip" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=157&crop=region&crop_left=995&crop_top=1068&crop_width=157&crop_height=704" width="157" height="704" alt="" loading="lazy" decoding="async" style="left:65%;top:10.654%;width:5.772%;height:46.013%;"><img data-l="tstrap" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=156&crop=region&crop_left=1435&crop_top=1794&crop_width=156&crop_height=339" width="156" height="339" alt="" loading="lazy" decoding="async" style="left:65.037%;top:22.418%;width:5.735%;height:22.157%;"></div>
+        <div class="fm__shade"></div>
+        <div class="fm__say"><div data-from="-9" data-to="9"><h2>Siada na walizce</h2><p>Pas z tyłu nasuwasz na rączkę i przez lotnisko ciągniesz już tylko jedną rzecz.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="fm fm--seat" data-scene="seat" style="--len:360">
+      <div class="fm__pin"><div class="fm__cut"><div class="fm__in">
+        <div class="fm__set" role="img" aria-label="Plecak pod fotelem"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_sets.jpg?v=1&width=1400&crop=region&crop_left=2488&crop_top=0&crop_width=2480&crop_height=1395" width="2480" height="1395" alt="" loading="lazy" decoding="async" style="inset:0;width:100%;height:100%"><div class="fm__bag"><img data-l="bag" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=989&crop=region&crop_left=0&crop_top=1068&crop_width=989&crop_height=720" width="989" height="720" alt="" loading="lazy" decoding="async" style="left:31.949%;top:49.15%;width:36.36%;height:47.059%;"><img data-l="dusk" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_cien.webp?v=1&width=495&crop=region&crop_left=0&crop_top=0&crop_width=495&crop_height=360" width="495" height="360" alt="" loading="lazy" decoding="async" style="left:31.949%;top:49.15%;width:36.36%;height:47.059%;opacity:0"></div><img data-l="curtain" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=737&crop=region&crop_left=1597&crop_top=1794&crop_width=737&crop_height=322" width="737" height="322" alt="" loading="lazy" decoding="async" style="left:38.7%;top:38.105%;width:27.4%;height:21.046%;opacity:0"><img data-l="legs" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=1348&crop=region&crop_left=0&crop_top=0&crop_width=1348&crop_height=1062" width="1348" height="1062" alt="" loading="lazy" decoding="async" style="left:24.412%;top:9.412%;width:49.559%;height:69.412%;opacity:0"><div class="fm__hand"><img data-l="hand" src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfa_b.webp?v=1&width=1429&crop=region&crop_left=0&crop_top=1794&crop_width=1429&crop_height=456" width="1429" height="456" alt="" loading="lazy" decoding="async" style="left:-11.029%;top:52.157%;width:52.537%;height:29.804%;"></div>
+        </div>
+        <div class="fm__shade"></div>
+        <div class="fm__say"><div data-from="-9" data-to="9"><h2>I pod fotel</h2><p>40 cm w głąb, 30 wszerz, 20 w górę. Przed lotem sprawdź limit swojej linii.</p></div></div>
+        </div></div><div class="fm__edge" aria-hidden="true"></div>
+      </div>
+    </div>
+  </s-pf-films>
+</section>
+<script type="module" src="s-pf-films.js"></script>
 
 <style>.lch{position:relative;overflow:hidden;background:linear-gradient(#F9C7C1,#FBD9C4 62%,#F3B99A);color:#14213D;padding:clamp(4rem,11svh,7.5rem) 0 clamp(1.5rem,4svh,2.5rem)}
   .lch__in{max-width:var(--spacing-page);margin-inline:auto;padding-inline:var(--spacing-margin)}
@@ -66,7 +170,7 @@
   @media (max-width:767px){
     .lch__row{padding:0;margin-inline:-9vw}
     .lch__go a{flex:1 1 9rem;padding-inline:1rem}
-  }</style><section class="lch">
+  }</style><section class="lch" id="premiera">
   <div class="lch__in"><h2>Premiera wkrótce</h2></div>
   <div class="lch__row" role="img" aria-label="Pięć plecaków PodFotel: szary, różowy, zielony, beżowy i czarny"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_szary.png?v=1&width=900" width="900" height="900" alt="" loading="lazy" decoding="async"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_rozowy.png?v=1&width=900" width="900" height="900" alt="" loading="lazy" decoding="async"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_zielony.png?v=1&width=900" width="900" height="900" alt="" loading="lazy" decoding="async"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_bezowy.png?v=1&width=900" width="900" height="900" alt="" loading="lazy" decoding="async"><img src="https://cdn.shopify.com/s/files/1/1119/0589/8830/files/01_przod_czarny.png?v=1&width=900" width="900" height="900" alt="" loading="lazy" decoding="async"></div>
   <div class="lch__in">

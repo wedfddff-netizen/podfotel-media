@@ -33,6 +33,10 @@ class PfGame extends HTMLElement {
       this.held = null;
       this.press(held, !!e.target.closest('.gm__push'));
     });
+    // As the first screen the game stays put while the next scene slides over it, so it rests as soon as the page moves on.
+    this.away = () => this.hasAttribute('data-first') && scrollY > innerHeight * 0.3;
+    this.back = () => { if (this.seen && !this.away()) this.wake(); };
+    addEventListener('scroll', this.back, { passive: true });
     this.watch = new IntersectionObserver(([e]) => {
       this.seen = e.isIntersecting;
       if (this.seen) this.wake();
@@ -42,6 +46,7 @@ class PfGame extends HTMLElement {
 
   disconnectedCallback() {
     this.watch?.disconnect();
+    removeEventListener('scroll', this.back);
     this.seen = false;
   }
 
@@ -53,7 +58,7 @@ class PfGame extends HTMLElement {
   }
 
   frame(now) {
-    if (!this.seen || !this.isConnected) { this.busy = false; return; }
+    if (!this.seen || !this.isConnected || this.away()) { this.busy = false; return; }
     const dt = Math.min(0.05, Math.max(0, (now - this.last) / 1000));
     this.last = now;
     if (this.state === 'swing') {
