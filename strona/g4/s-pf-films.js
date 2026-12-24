@@ -9,19 +9,19 @@ const TILT = Math.atan(SLANT);
 
 // What flies in: name, middle of its place in the backpack, turn, scale, share of the arc.
 const THINGS = [
-  ['sweter', 1318, 1100, 12, 0.95, 0],
-  ['koszulki', 1311, 1020, 20, 1.1, 1],
-  ['buty', 1296, 920, 14, 0.95, 2],
-  ['kosmetyczka', 1229, 780, -14, 0.92, 3],
-  ['okulary', 1262, 700, -14, 0.85, 3],
-  ['paszport', 1440, 720, -10, 0.7, 4],
-  ['sluchawki', 1429, 790, 4, 0.75, 4],
-  ['termos', 1500, 850, 24, 0.82, 5],
-  ['laptop', 1378, 680, 24, 0.62, 6],
+  ['sweter', 1322, 1088, 12, 0.95, 0],
+  ['koszulki', 1326, 1014, 20, 1.1, 1],
+  ['buty', 1288, 929, 14, 0.95, 2],
+  ['kosmetyczka', 1232, 805, -14, 0.92, 3],
+  ['okulary', 1256, 692, -14, 0.85, 3],
+  ['paszport', 1428, 737, -10, 0.7, 4],
+  ['sluchawki', 1395, 810, 4, 0.75, 4],
+  ['termos', 1505, 873, 24, 0.82, 5],
+  ['laptop', 1363, 658, 24, 0.62, 6],
 ];
 // The packed photo appears from the bottom up, one level per thing: share of its height that is still hidden from the top.
-const LEVEL = [0.62, 0.53, 0.4, 0.27, 0.22, 0.17, 0];
-const FEATHER = 9; // soft edge of that level, in percent
+const LEVEL = [0.58, 0.52, 0.43, 0.36, 0.3, 0.2, 0];
+const FEATHER = 4; // soft edge of that level, in percent
 
 // Writes a style only when it really changes.
 const seen = new WeakMap();
@@ -159,7 +159,7 @@ class PfFilms extends HTMLElement {
     const landed = new Array(7).fill(1);
     THINGS.forEach(([name, tx, ty, turn, scale, slot], n) => {
       const el = l[`pk_${name}`];
-      const from = 0.1 + slot * 0.074;
+      const from = slot < 3 ? 0.1 + slot * 0.09 : 0.28 + slot * 0.03; // the small things on top drop in together
       const t = ease(span(p, from, from + 0.15));
       show(el, t < 1);
       landed[slot] = Math.min(landed[slot], t);

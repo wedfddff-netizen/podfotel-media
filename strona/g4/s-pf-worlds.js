@@ -14,9 +14,9 @@ const PULLS_MACRO = 0.611; // and in the close-up
 const SLICE = [0.31, 0.4487]; // phones load only this part of the close-up: left edge and width
 // The backpacks fly in formation: x and y in percent of the screen, size, turn, depth. First wide screens, then phones.
 const WING = [
-  [[23.5, 57, 0.62, -9, 0.6], [23, 47, 0.56, -9, 0.6]],
-  [[76.5, 57, 0.62, 9, 0.6], [77, 47, 0.56, 9, 0.6]],
-  [[50, 59, 0.78, 0, 1], [50, 66, 0.8, 0, 1]],
+  [[24.5, 56, 0.58, -9, 0.6], [23, 47, 0.56, -9, 0.6]],
+  [[75.5, 56, 0.58, 9, 0.6], [77, 47, 0.56, 9, 0.6]],
+  [[50, 55.5, 0.7, 0, 1], [50, 65, 0.8, 0, 1]],
 ];
 
 class PfWorlds extends HTMLElement {
@@ -106,7 +106,7 @@ class PfWorlds extends HTMLElement {
   }
 
   // Width of the zip close-up: large enough to cover the screen while it fades in.
-  close() { return Math.max(this.box.w * 1.25, this.box.h * 1.75); }
+  close() { return Math.max(this.box.w * 1.25, this.box.h * 1.9); }
 
   // Writes a style only when it really changes.
   put(el, key, value) {
