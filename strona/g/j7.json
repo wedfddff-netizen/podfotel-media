@@ -1,0 +1,24 @@
+[
+ {
+  "name": "gate_a",
+  "mp": 1.7,
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_lotnisko2.jpg",
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/ref_gate.jpg",
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_bezowy.webp"
+  ],
+  "prompt": "Photorealistic wide airport scene. Keep the empty airport hall of image 1 exactly as it is: same framing, same windows, same pink and orange sunset sky, same parked white airplane, same polished floor, same light. Add one champagne aluminium cabin suitcase with vertical grooves standing upright on the floor in the right half of the picture, its centre at about 63 percent of the picture width, and the cream backpack sitting on top of it exactly like in image 2. The suitcase is seen from the front, slightly turned so its right side shows. The backpack stands upright with its whole flat base resting firmly and level on the flat top of the suitcase, centred, slightly narrower than the suitcase, facing the camera in the same direction as the suitcase. The extended telescopic handle rises from the back of the suitcase, behind the backpack, and its grip is visible above it. The backpack is exactly the one from image 3: smooth cream nylon, curved flap across the upper front, vertical centre seam with a small bar tack, brown zipper pulls, brown side zipper, brown webbing straps with black buckles, brown piping at the base, cream top handle. Suitcase and backpack together fill about 75 percent of the picture height, wheels on the floor, real contact shadows between backpack and suitcase and soft reflections on the floor. No people, no hands, no text, no logo.",
+  "seed": 7
+ },
+ {
+  "name": "gate_b",
+  "mp": 1.7,
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfh_lotnisko2.jpg",
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/ref_gate.jpg",
+   "https://cdn.shopify.com/s/files/1/1119/0589/8830/files/pfn_przod_bezowy.webp"
+  ],
+  "prompt": "Photorealistic wide airport scene. Keep the empty airport hall of image 1 exactly as it is: same framing, same windows, same pink and orange sunset sky, same parked white airplane, same polished floor, same light. Add one champagne aluminium cabin suitcase with vertical grooves standing upright on the floor in the right half of the picture, its centre at about 63 percent of the picture width, and the cream backpack sitting on top of it exactly like in image 2. The suitcase is seen from the front, slightly turned so its right side shows. The backpack stands upright with its whole flat base resting firmly and level on the flat top of the suitcase, centred, slightly narrower than the suitcase, facing the camera in the same direction as the suitcase. The extended telescopic handle rises from the back of the suitcase, behind the backpack, and its grip is visible above it. The backpack is exactly the one from image 3: smooth cream nylon, curved flap across the upper front, vertical centre seam with a small bar tack, brown zipper pulls, brown side zipper, brown webbing straps with black buckles, brown piping at the base, cream top handle. Suitcase and backpack together fill about 75 percent of the picture height, wheels on the floor, real contact shadows between backpack and suitcase and soft reflections on the floor. No people, no hands, no text, no logo.",
+  "seed": 23
+ }
+]
