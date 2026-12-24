@@ -1,0 +1,1 @@
+cd /content && rm -rf comfyui && git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI.git comfyui && pip install -q -r comfyui/requirements.txt 2>&1 | tail -1; git clone -q --depth 1 https://github.com/neuregex/ComfyUI-freefield comfyui/custom_nodes/ComfyUI-freefield; mkdir -p pf out; echo INSTALL_OK; cd pf; python setup3.py
