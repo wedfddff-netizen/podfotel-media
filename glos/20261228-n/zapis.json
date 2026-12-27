@@ -1,0 +1,10 @@
+{
+ "p3.wav": {
+  "model": "gemini-3.5-flash",
+  "wynik": "Oto wierny zapis nagrania z podziałem na frazy i czasem ich trwania:\n\n00:00 - 00:01 Trzy błędy przy bramce.\n00:01 - 00:02 Który jest twój?\n00:03 - 00:05 Jeden: kurtka w rękach.\n00:05 - 00:07 Załóż ją na siebie.\n00:07 - 00:09 Dwa: wypchana kieszeń.\n00:09 - 00:11 Przełóż rzeczy do środka.\n00:12 - 00:14 Trzy: paszport na dnie.\n00:14 - 00:16 Schowaj go z przodu.\n00:16 - 00:19 Jeden, dwa, czy trzy?\n00:19 - 00:21 To nasz plecak pod fotel.\n00:21 - 00:23 Premiera wkrótce."
+ },
+ "p4.wav": {
+  "model": "gemini-3.5-flash",
+  "wynik": "Oto wierna transkrypcja nagrania z podziałem na frazy i czasem w sekundach:\n\n00:00 - 00:02 Trzy takie same plecaki.  \n00:02 - 00:05 Jeden jest źle spakowany.  \n00:05 - 00:07 Widzisz który?  \n00:07 - 00:08 A?  \n00:08 - 00:09 B?  \n00:09 - 00:10 C?  \n00:10 - 00:12 Ostatnia szansa!  \n00:13 - 00:14 B!  \n00:14 - 00:16 Wypchnana kieszeń.  \n00:16 - 00:17 Udało się?  \n00:17 - 00:19 Napisz literę.  \n00:19 - 00:21 To nasz plecak pod fotel.  \n00:22 - 00:24 Premiera wkrótce."
+ }
+}
