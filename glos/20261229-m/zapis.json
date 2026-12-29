@@ -1,0 +1,132 @@
+{
+  "m1.wav": [
+    {
+      "start": 0.0,
+      "end": 1.76,
+      "tekst": "Płacenie na lotnisku kontra nasz plecak."
+    },
+    {
+      "start": 1.76,
+      "end": 6.31,
+      "tekst": "To plecak pod fotel, stworzony dla tych, którzy uwielbiają podróżować, ale nie lubią dopłacać."
+    },
+    {
+      "start": 6.31,
+      "end": 8.57,
+      "tekst": "Ma masę kieszeni, w tym osobną na laptopa."
+    },
+    {
+      "start": 8.57,
+      "end": 10.74,
+      "tekst": "Buty mają swoją komorę na dole."
+    },
+    {
+      "start": 10.74,
+      "end": 13.68,
+      "tekst": "Telefon i paszport chowasz w klapie, a bidon z boku."
+    },
+    {
+      "start": 13.68,
+      "end": 16.48,
+      "tekst": "Zamów swój już dziś na naszej stronie. Link w bio!"
+    }
+  ],
+  "m2.wav": [
+    {
+      "start": 0.0,
+      "end": 4.29,
+      "tekst": "Nie pokazuj tego osobom, które uwielbiają podróżować!"
+    },
+    {
+      "start": 4.29,
+      "end": 11.13,
+      "tekst": "Jedna kieszeń na laptopa, druga na buty, trzecia na telefon i paszport, a nawet pasek na walizkę!"
+    },
+    {
+      "start": 11.13,
+      "end": 13.33,
+      "tekst": "Nadal płacisz za bagaż?"
+    },
+    {
+      "start": 13.33,
+      "end": 15.19,
+      "tekst": "Czas to zmienić. Link w bio!"
+    }
+  ],
+  "m3.wav": [
+    {
+      "start": 0.0,
+      "end": 2.39,
+      "tekst": "To tylko głupi plecak?"
+    },
+    {
+      "start": 2.39,
+      "end": 4.75,
+      "tekst": "Nie, to plecak pod fotel!"
+    },
+    {
+      "start": 4.75,
+      "end": 10.15,
+      "tekst": "Wsuwa się pod fotel, oszczędzasz nawet do 300 zł i masz trzy kolory do wyboru."
+    },
+    {
+      "start": 10.15,
+      "end": 11.48,
+      "tekst": "Link w bio!"
+    }
+  ],
+  "m4.wav": [
+    {
+      "start": 0.0,
+      "end": 2.82,
+      "tekst": "Podróżujesz w 2027?"
+    },
+    {
+      "start": 2.82,
+      "end": 4.91,
+      "tekst": "Musisz mieć ten plecak."
+    },
+    {
+      "start": 4.91,
+      "end": 8.57,
+      "tekst": "Kieszeń na laptopa, na buty, a nawet na bidon."
+    },
+    {
+      "start": 8.57,
+      "end": 9.84,
+      "tekst": "Aż trzy kolory."
+    },
+    {
+      "start": 9.84,
+      "end": 11.37,
+      "tekst": "Zniżka? Napisz na priv."
+    },
+    {
+      "start": 11.37,
+      "end": 12.72,
+      "tekst": "Link w bio!"
+    }
+  ],
+  "m5.wav": [
+    {
+      "start": 0.0,
+      "end": 3.54,
+      "tekst": "Kupujesz nasz plecak i nie płacisz za bagaż."
+    },
+    {
+      "start": 3.54,
+      "end": 4.48,
+      "tekst": "Oto on."
+    },
+    {
+      "start": 4.48,
+      "end": 7.7,
+      "tekst": "Mnóstwo kieszeni, dużo miejsca na wszystko co sobie zechcesz."
+    },
+    {
+      "start": 7.7,
+      "end": 9.61,
+      "tekst": "Kup teraz, link w bio."
+    }
+  ]
+}
