@@ -1,0 +1,86 @@
+{
+  "h1a.wav": [
+    {
+      "start": 0.67,
+      "end": 2.1,
+      "text": "Płacenie na lotnisku"
+    },
+    {
+      "start": 2.16,
+      "end": 3.95,
+      "text": "kontra nasz plecak."
+    },
+    {
+      "start": 4.28,
+      "end": 10.22,
+      "text": "To plecak pod fotel, stworzony dla tych, którzy uwielbiają podróżować, ale nie lubią dopłacać."
+    },
+    {
+      "start": 10.59,
+      "end": 13.84,
+      "text": "Ma masę kieszeni, w tym osobną na laptopa."
+    },
+    {
+      "start": 14.28,
+      "end": 16.89,
+      "text": "Buty mają swoją komorę na dole."
+    },
+    {
+      "start": 17.15,
+      "end": 20.57,
+      "text": "Telefon i paszport chowasz w klapie, a bidon z boku."
+    },
+    {
+      "start": 20.89,
+      "end": 23.25,
+      "text": "Zamów swój już dziś na naszej stronie."
+    },
+    {
+      "start": 23.38,
+      "end": 24.43,
+      "text": "Link w bio."
+    }
+  ],
+  "h1b.wav": [
+    {
+      "start": 0.67,
+      "end": 2.1,
+      "text": "Płacenie na lotnisku"
+    },
+    {
+      "start": 2.16,
+      "end": 3.95,
+      "text": "kontra nasz plecak."
+    },
+    {
+      "start": 4.28,
+      "end": 10.22,
+      "text": "To plecak pod fotel, stworzony dla tych, którzy uwielbiają podróżować, ale nie lubią dopłacać."
+    },
+    {
+      "start": 10.59,
+      "end": 13.84,
+      "text": "Ma masę kieszeni, w tym osobną na laptopa."
+    },
+    {
+      "start": 14.28,
+      "end": 16.89,
+      "text": "Buty mają swoją komorę na dole."
+    },
+    {
+      "start": 17.15,
+      "end": 20.57,
+      "text": "Telefon i paszport chowasz w klapie, a bidon z boku."
+    },
+    {
+      "start": 20.89,
+      "end": 23.25,
+      "text": "Zamów swój już dziś na naszej stronie."
+    },
+    {
+      "start": 23.38,
+      "end": 24.43,
+      "text": "Link w bio."
+    }
+  ]
+}
